@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-06T19:44:13.167245+00:00",
-  "cash_usd": 500.0,
-  "equity": 994.9,
+  "updated_at": "2026-12-06T19:45:44.035802+00:00",
+  "cash_usd": 250.0,
+  "equity": 993.35,
   "realized_pnl": 0,
-  "unrealized_pnl": -5.1,
-  "total_pnl": -5.1,
+  "unrealized_pnl": -6.65,
+  "total_pnl": -6.65,
   "closed_trades": 0,
   "wins": 0,
   "losses": 0,
   "win_rate_pct": 0.0,
-  "max_drawdown_pct": 0.51,
+  "max_drawdown_pct": 0.67,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 0,
@@ -34,8 +34,8 @@
   },
   "positions": {
     "XBTUSD": {
-      "quantity": 0.0,
-      "entry_price": null
+      "quantity": 0.00538416096143024,
+      "entry_price": 46247.5
     },
     "ETHUSD": {
       "quantity": 0.1724380438385514,
@@ -68,6 +68,15 @@
       "quantity": 4.035066991796224,
       "fee_usd": 0.9960159362549801,
       "total_usd": 250.0
+    },
+    {
+      "time": "2026-12-06T19:45:44.034993+00:00",
+      "pair": "XBTUSD",
+      "side": "BUY",
+      "price": 46247.5,
+      "quantity": 0.00538416096143024,
+      "fee_usd": 0.9960159362549801,
+      "total_usd": 250.0
     }
   ],
   "equity_history": [
@@ -78,6 +87,10 @@
     {
       "time": "2026-12-06T19:44:13.166669+00:00",
       "equity": 994.9030073250025
+    },
+    {
+      "time": "2026-12-06T19:45:44.035079+00:00",
+      "equity": 993.3472152783716
     }
   ]
 }
