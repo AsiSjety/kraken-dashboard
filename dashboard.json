@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-06T21:39:27.314653+00:00",
+  "updated_at": "2026-12-06T22:39:18.996023+00:00",
   "cash_usd": 0.0,
-  "equity": 994.64,
+  "equity": 986.81,
   "realized_pnl": 0,
-  "unrealized_pnl": -5.36,
-  "total_pnl": -5.36,
+  "unrealized_pnl": -13.19,
+  "total_pnl": -13.19,
   "closed_trades": 0,
   "wins": 0,
   "losses": 0,
   "win_rate_pct": 0.0,
-  "max_drawdown_pct": 0.67,
+  "max_drawdown_pct": 1.32,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 0,
@@ -124,6 +124,10 @@
     {
       "time": "2026-12-06T21:39:27.314025+00:00",
       "equity": 994.6386133557639
+    },
+    {
+      "time": "2026-12-06T22:39:18.995497+00:00",
+      "equity": 986.8118114159042
     }
   ]
 }
