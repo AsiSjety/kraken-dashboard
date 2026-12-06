@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kraken Trading Bot</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#eef2ff;font-family:Arial,sans-serif;padding:24px}
+main{max-width:1100px;margin:auto}
+h1{font-size:28px;margin-bottom:6px}
+.sub{color:#94a3b8;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.card{background:#151d32;border:1px solid #293550;border-radius:14px;padding:20px}
+.label{color:#94a3b8;font-size:13px}
+.value{font-size:25px;font-weight:bold;margin-top:12px;overflow-wrap:anywhere}
+.green{color:#34d399}.red{color:#fb7185}
+section{margin-top:22px}
+h2{font-size:18px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid #293550;font-size:14px}
+th{color:#94a3b8}
+.panel{overflow-x:auto;background:#151d32;border:1px solid #293550;border-radius:14px;padding:16px}
+canvas{width:100%;height:230px}
+footer{color:#64748b;font-size:12px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<h1>Kraken Trading Bot</h1>
+<div class="sub">Paper trading · Automatické statistiky · Aktualizace z GitHub Actions</div>
+
+<div class="grid">
+<div class="card"><div class="label">Hodnota účtu</div><div class="value" id="equity">Načítám…</div></div>
+<div class="card"><div class="label">Hotovost</div><div class="value" id="cash">—</div></div>
+<div class="card"><div class="label">Celkový P/L</div><div class="value" id="pnl">—</div></div>
+<div class="card"><div class="label">Úspěšnost obchodů</div><div class="value" id="winrate">—</div></div>
+<div class="card"><div class="label">Uzavřené obchody</div><div class="value" id="trades">—</div></div>
+<div class="card"><div class="label">Max. propad</div><div class="value" id="drawdown">—</div></div>
+</div>
+
+<section>
+<h2>Vývoj hodnoty účtu</h2>
+<div class="panel"><canvas id="chart" width="1000" height="230"></canvas></div>
+</section>
+
+<section>
+<h2>Portfolio</h2>
+<div class="panel"><table>
+<thead><tr><th>Měna</th><th>Množství</th><th>Vstupní cena</th></tr></thead>
+<tbody id="positions"><tr><td colspan="3">Načítám…</td></tr></tbody>
+</table></div>
+</section>
+
+<section>
+<h2>Poslední obchody</h2>
+<div class="panel"><table>
+<thead><tr><th>Čas</th><th>Pár</th><th>Směr</th><th>Cena</th><th>Poplatek</th></tr></thead>
+<tbody id="history"><tr><td colspan="5">Načítám…</td></tr></tbody>
+</table></div>
+</section>
+
+<footer id="updated">Čekám na data…</footer>
+</main>
+
+<script>
+const money = n => "$" + Number(n || 0).toFixed(2);
+const safe = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+async function load(){
+ try{
+  const r=await fetch("./dashboard.json?t="+Date.now());
+  if(!r.ok) throw new Error("Data zatím nejsou dostupná");
+  const d=await r.json();
+
+  document.getElementById("equity").textContent=money(d.equity);
+  document.getElementById("cash").textContent=money(d.cash_usd);
+  const pnl=document.getElementById("pnl");
+  pnl.textContent=money(d.total_pnl);
+  pnl.className="value "+(d.total_pnl>=0?"green":"red");
+  document.getElementById("winrate").textContent=Number(d.win_rate_pct||0).toFixed(1)+" %";
+  document.getElementById("trades").textContent=d.closed_trades ?? 0;
+  document.getElementById("drawdown").textContent=Number(d.max_drawdown_pct||0).toFixed(2)+" %";
+
+  document.getElementById("positions").innerHTML=Object.entries(d.positions||{}).map(([pair,p])=>
+   `<tr><td>${safe(pair)}</td><td>${Number(p.quantity||0).toFixed(8)}</td><td>${p.entry_price?money(p.entry_price):"—"}</td></tr>`
+  ).join("") || '<tr><td colspan="3">Žádné pozice</td></tr>';
+
+  document.getElementById("history").innerHTML=(d.trades||[]).slice(-10).reverse().map(t=>
+   `<tr><td>${safe(t.time||"")}</td><td>${safe(t.pair)}</td><td>${safe(t.side)}</td><td>${money(t.price)}</td><td>${money(t.fee_usd)}</td></tr>`
+  ).join("") || '<tr><td colspan="5">Zatím žádné obchody</td></tr>';
+
+  const points=d.equity_history||[];
+  const c=document.getElementById("chart"),ctx=c.getContext("2d");
+  ctx.clearRect(0,0,c.width,c.height);
+  if(points.length>1){
+   const vals=points.map(p=>Number(p.equity||0));
+   const min=Math.min(...vals),max=Math.max(...vals),range=max-min||1;
+   ctx.strokeStyle="#34d399";ctx.lineWidth=3;ctx.beginPath();
+   vals.forEach((v,i)=>{
+    const x=20+i*(c.width-40)/(vals.length-1);
+    const y=c.height-20-(v-min)/range*(c.height-40);
+    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
+   });
+   ctx.stroke();
+  }else{
+   ctx.fillStyle="#94a3b8";ctx.font="16px Arial";ctx.fillText("Čekáme na další záznamy hodnoty účtu",20,110);
+  }
+  document.getElementById("updated").textContent="Poslední aktualizace: "+new Date(d.updated_at||Date.now()).toLocaleString("cs-CZ");
+ }catch(e){
+  document.getElementById("updated").textContent="Data zatím nejsou dostupná. Stránka se zkusí obnovit.";
+ }
+}
+load();setInterval(load,60000);
+</script>
+</body>
+</html>
