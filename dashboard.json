@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-06T19:45:44.035802+00:00",
-  "cash_usd": 250.0,
-  "equity": 993.35,
+  "updated_at": "2026-12-06T20:00:08.136004+00:00",
+  "cash_usd": 0.0,
+  "equity": 996.05,
   "realized_pnl": 0,
-  "unrealized_pnl": -6.65,
-  "total_pnl": -6.65,
+  "unrealized_pnl": -3.95,
+  "total_pnl": -3.95,
   "closed_trades": 0,
   "wins": 0,
   "losses": 0,
@@ -14,22 +14,34 @@
     "XBTUSD": {
       "closed_trades": 0,
       "wins": 0,
-      "realized_pnl": 0
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
     },
     "ETHUSD": {
       "closed_trades": 0,
       "wins": 0,
-      "realized_pnl": 0
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
     },
     "SOLUSD": {
       "closed_trades": 0,
       "wins": 0,
-      "realized_pnl": 0
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
     },
     "XRPUSD": {
       "closed_trades": 0,
       "wins": 0,
-      "realized_pnl": 0
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
     }
   },
   "positions": {
@@ -46,8 +58,8 @@
       "entry_price": 61.71
     },
     "XRPUSD": {
-      "quantity": 0.0,
-      "entry_price": null
+      "quantity": 321.9601552414598,
+      "entry_price": 0.7734
     }
   },
   "trades": [
@@ -77,6 +89,15 @@
       "quantity": 0.00538416096143024,
       "fee_usd": 0.9960159362549801,
       "total_usd": 250.0
+    },
+    {
+      "time": "2026-12-06T20:00:08.135396+00:00",
+      "pair": "XRPUSD",
+      "side": "BUY",
+      "price": 0.7734,
+      "quantity": 321.9601552414598,
+      "fee_usd": 0.9960159362549801,
+      "total_usd": 250.0
     }
   ],
   "equity_history": [
@@ -91,6 +112,10 @@
     {
       "time": "2026-12-06T19:45:44.035079+00:00",
       "equity": 993.3472152783716
+    },
+    {
+      "time": "2026-12-06T20:00:08.135424+00:00",
+      "equity": 996.0451821804414
     }
   ]
 }
