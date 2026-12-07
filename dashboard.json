@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-07T18:28:09.775884+00:00",
-  "cash_usd": 610.9,
-  "equity": 1009.31,
-  "realized_pnl": 10.9,
-  "unrealized_pnl": -1.59,
-  "total_pnl": 9.31,
-  "closed_trades": 7,
+  "updated_at": "2026-12-07T19:03:51.703112+00:00",
+  "cash_usd": 905.68,
+  "equity": 1005.72,
+  "realized_pnl": 5.68,
+  "unrealized_pnl": 0.03,
+  "total_pnl": 5.72,
+  "closed_trades": 10,
   "wins": 3,
-  "losses": 4,
-  "win_rate_pct": 42.86,
+  "losses": 7,
+  "win_rate_pct": 30.0,
   "gross_profit": 21.0092,
-  "gross_loss": 10.1082,
-  "profit_factor": 2.0784,
-  "expectancy_per_trade": 1.5573,
+  "gross_loss": 15.3247,
+  "profit_factor": 1.3709,
+  "expectancy_per_trade": 0.5685,
   "average_win": 7.0031,
-  "average_loss": -2.5271,
-  "total_fees": 11.2608,
+  "average_loss": -2.1892,
+  "total_fees": 12.053,
   "decision_counts": {
     "BUY": 44,
-    "SELL": 52,
-    "WAIT": 56
+    "SELL": 65,
+    "WAIT": 67
   },
   "max_drawdown_pct": 1.32,
   "pair_stats": {
     "XBTUSD": {
-      "closed_trades": 2,
+      "closed_trades": 3,
       "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "realized_pnl": 5.180039108513469,
-      "average_pnl": 2.5900195542567346,
+      "losses": 2,
+      "win_rate": 33.33333333333333,
+      "realized_pnl": 2.9767613531295893,
+      "average_pnl": 0.9922537843765298,
       "gross_profit": 6.36132802699143,
-      "gross_loss": 1.1812889184779607,
-      "profit_factor": 5.385073818509805
+      "gross_loss": 3.3845666738618405,
+      "profit_factor": 1.8795103302642464
     },
     "ETHUSD": {
       "closed_trades": 2,
@@ -46,14 +46,14 @@
       "profit_factor": 2.5104455981731797
     },
     "SOLUSD": {
-      "closed_trades": 2,
+      "closed_trades": 3,
       "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "win_rate": 0.0,
-      "realized_pnl": -6.504998289485613,
-      "average_pnl": -3.2524991447428064,
+      "realized_pnl": -9.513554229659348,
+      "average_pnl": -3.171184743219783,
       "gross_profit": 0,
-      "gross_loss": 6.504998289485613,
+      "gross_loss": 9.513554229659348,
       "profit_factor": 0.0
     },
     "XRPUSD": {
@@ -167,15 +167,15 @@
       "profit_factor": null
     },
     "GBPUSD": {
-      "closed_trades": 0,
+      "closed_trades": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
+      "realized_pnl": -0.004605923778484566,
+      "average_pnl": -0.004605923778484566,
       "gross_profit": 0,
-      "gross_loss": 0,
-      "profit_factor": null
+      "gross_loss": 0.004605923778484566,
+      "profit_factor": 0.0
     },
     "AUDUSD": {
       "closed_trades": 0,
@@ -290,9 +290,9 @@
   },
   "positions": {
     "XBTUSD": {
-      "quantity": 0.002069333910053935,
-      "entry_price": 48132.2,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "ETHUSD": {
       "quantity": 0.0,
@@ -300,9 +300,9 @@
       "entry_quote_to_usd_rate": null
     },
     "SOLUSD": {
-      "quantity": 1.6328130102540657,
-      "entry_price": 61.0,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "XRPUSD": {
       "quantity": 0.0,
@@ -355,9 +355,9 @@
       "entry_quote_to_usd_rate": 1.0
     },
     "GBPUSD": {
-      "quantity": 76.9680789154883,
-      "entry_price": 1.29911,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "AUDUSD": {
       "quantity": 0.0,
@@ -579,6 +579,36 @@
       "quantity": 1.6328130102540657,
       "fee_usd": 0.39840637450199207,
       "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-07T19:03:51.673399+00:00",
+      "pair": "XBTUSD",
+      "side": "SELL",
+      "price": 47449.8,
+      "quantity": 0.002069333910053935,
+      "fee_usd": 0.3927579206611089,
+      "proceeds_usd": 97.7967222446161,
+      "realized_pnl_usd": -2.20327775538388
+    },
+    {
+      "time": "2026-12-07T19:03:51.673447+00:00",
+      "pair": "SOLUSD",
+      "side": "SELL",
+      "price": 59.64,
+      "quantity": 1.6328130102540657,
+      "fee_usd": 0.3895238717262099,
+      "proceeds_usd": 96.99144405982626,
+      "realized_pnl_usd": -3.0085559401737356
+    },
+    {
+      "time": "2026-12-07T19:03:51.673555+00:00",
+      "pair": "GBPUSD",
+      "side": "SELL",
+      "price": 1.29931,
+      "quantity": 76.9680789154883,
+      "fee_usd": 0.01000053946156831,
+      "proceeds_usd": 99.99539407622153,
+      "realized_pnl_usd": -0.004605923778484566
     }
   ],
   "equity_history": [
@@ -681,41 +711,10 @@
     {
       "time": "2026-12-07T18:28:09.773727+00:00",
       "equity": 1009.3134354211337
-    }
-  ],
-  "gold_scalper": {
-    "mode": "PAPER ONLY - NO REAL ORDERS",
-    "symbol": "PF_XAUUSD",
-    "market": "Kraken Futures Gold 24/7 Pyth Index",
-    "stream": "Public Futures WebSocket ticker; updates throttled to approximately 1 second",
-    "starting_cash_usd": 250.0,
-    "cash_usd": 250.0,
-    "equity_usd": 250.0,
-    "total_pnl_usd": 0.0,
-    "realized_pnl_usd": 0,
-    "unrealized_pnl_usd": 0.0,
-    "closed_trades": 0,
-    "open_trades": 0,
-    "wins": 0,
-    "losses": 0,
-    "win_rate_pct": 0.0,
-    "total_fees_usd": 0.0,
-    "funding_paid_usd": 0.0,
-    "max_drawdown_pct": 0.0,
-    "daily_trade_count": 0,
-    "daily_loss_limit_pct": 2.5,
-    "last_price": 3763.5950000000003,
-    "last_spread_pct": 0.02311619608380672,
-    "last_signal": "WAIT",
-    "last_action": "NONE",
-    "samples": 249,
-    "decisions": 249,
-    "position": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_time": null
     },
-    "updated_at": "2026-12-07T18:32:30.450406+00:00",
-    "trades": []
-  }
+    {
+      "time": "2026-12-07T19:03:51.673742+00:00",
+      "equity": 1005.7169947497408
+    }
+  ]
 }
