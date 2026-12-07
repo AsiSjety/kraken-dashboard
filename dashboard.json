@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:37:37.013745+00:00",
+  "updated_at": "2026-12-07T11:28:53.778295+00:00",
   "cash_usd": 1017.65,
   "equity": 1017.65,
   "realized_pnl": 17.65,
@@ -42,24 +42,80 @@
       "win_rate": 100.0,
       "realized_pnl": 8.567707447942894,
       "average_pnl": 8.567707447942894
+    },
+    "EURUSD": {
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
+    },
+    "GBPUSD": {
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
+    },
+    "AUDUSD": {
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
+    },
+    "EURGBP": {
+      "closed_trades": 0,
+      "wins": 0,
+      "losses": 0,
+      "win_rate": 0.0,
+      "realized_pnl": 0,
+      "average_pnl": 0.0
     }
   },
   "positions": {
     "XBTUSD": {
       "quantity": 0.0,
-      "entry_price": null
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "ETHUSD": {
       "quantity": 0.0,
-      "entry_price": null
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "SOLUSD": {
       "quantity": 0.0,
-      "entry_price": null
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "XRPUSD": {
       "quantity": 0.0,
-      "entry_price": null
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
+    },
+    "EURUSD": {
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
+    },
+    "GBPUSD": {
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
+    },
+    "AUDUSD": {
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
+    },
+    "EURGBP": {
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     }
   },
   "trades": [
@@ -203,6 +259,10 @@
     },
     {
       "time": "2026-12-07T10:37:37.012657+00:00",
+      "equity": 1017.6507063519828
+    },
+    {
+      "time": "2026-12-07T11:28:53.776888+00:00",
       "equity": 1017.6507063519828
     }
   ]
