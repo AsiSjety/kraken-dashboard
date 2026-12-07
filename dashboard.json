@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-07T22:43:14.851129+00:00",
-  "cash_usd": 704.34,
-  "equity": 1001.95,
-  "realized_pnl": 4.34,
-  "unrealized_pnl": -2.39,
-  "total_pnl": 1.95,
-  "closed_trades": 14,
+  "updated_at": "2026-12-07T23:41:46.994260+00:00",
+  "cash_usd": 901.64,
+  "equity": 1001.21,
+  "realized_pnl": 1.64,
+  "unrealized_pnl": -0.43,
+  "total_pnl": 1.21,
+  "closed_trades": 16,
   "wins": 3,
-  "losses": 11,
-  "win_rate_pct": 21.43,
+  "losses": 13,
+  "win_rate_pct": 18.75,
   "gross_profit": 21.0092,
-  "gross_loss": 16.6726,
-  "profit_factor": 1.2601,
-  "expectancy_per_trade": 0.3098,
+  "gross_loss": 19.3719,
+  "profit_factor": 1.0845,
+  "expectancy_per_trade": 0.1023,
   "average_win": 7.0031,
-  "average_loss": -1.5157,
-  "total_fees": 14.0933,
+  "average_loss": -1.4901,
+  "total_fees": 14.8857,
   "decision_counts": {
     "BUY": 51,
-    "SELL": 107,
-    "WAIT": 90
+    "SELL": 122,
+    "WAIT": 99
   },
-  "max_drawdown_pct": 1.54,
+  "max_drawdown_pct": 1.62,
   "pair_stats": {
     "XBTUSD": {
-      "closed_trades": 3,
+      "closed_trades": 4,
       "wins": 1,
-      "losses": 2,
-      "win_rate": 33.33333333333333,
-      "realized_pnl": 2.9767613531295893,
-      "average_pnl": 0.9922537843765298,
+      "losses": 3,
+      "win_rate": 25.0,
+      "realized_pnl": 2.0902448756067287,
+      "average_pnl": 0.5225612189016822,
       "gross_profit": 6.36132802699143,
-      "gross_loss": 3.3845666738618405,
-      "profit_factor": 1.8795103302642464
+      "gross_loss": 4.271083151384701,
+      "profit_factor": 1.4893945637487913
     },
     "ETHUSD": {
       "closed_trades": 2,
@@ -145,15 +145,15 @@
       "profit_factor": null
     },
     "XLMUSD": {
-      "closed_trades": 0,
+      "closed_trades": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
+      "realized_pnl": -1.8127499557886608,
+      "average_pnl": -1.8127499557886608,
       "gross_profit": 0,
-      "gross_loss": 0,
-      "profit_factor": null
+      "gross_loss": 1.8127499557886608,
+      "profit_factor": 0.0
     },
     "EURUSD": {
       "closed_trades": 1,
@@ -290,9 +290,9 @@
   },
   "positions": {
     "XBTUSD": {
-      "quantity": 0.002084814455015992,
-      "entry_price": 47774.8,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "ETHUSD": {
       "quantity": 0.0,
@@ -345,9 +345,9 @@
       "entry_quote_to_usd_rate": null
     },
     "XLMUSD": {
-      "quantity": 793.1705100219632,
-      "entry_price": 0.125574,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "EURUSD": {
       "quantity": 0.0,
@@ -703,6 +703,26 @@
       "quantity": 793.1705100219632,
       "fee_usd": 0.398406374501992,
       "total_usd": 99.99999999999999
+    },
+    {
+      "time": "2026-12-07T23:41:46.990400+00:00",
+      "pair": "XBTUSD",
+      "side": "SELL",
+      "price": 47731.6,
+      "quantity": 0.002084814455015992,
+      "fee_usd": 0.3980461185641652,
+      "proceeds_usd": 99.11348352247714,
+      "realized_pnl_usd": -0.8865164775228607
+    },
+    {
+      "time": "2026-12-07T23:41:46.990548+00:00",
+      "pair": "XLMUSD",
+      "side": "SELL",
+      "price": 0.124288,
+      "quantity": 793.1705100219632,
+      "fee_usd": 0.39432630539843905,
+      "proceeds_usd": 98.18725004421132,
+      "realized_pnl_usd": -1.8127499557886608
     }
   ],
   "equity_history": [
@@ -821,6 +841,10 @@
     {
       "time": "2026-12-07T22:43:14.847115+00:00",
       "equity": 1001.9461262349954
+    },
+    {
+      "time": "2026-12-07T23:41:46.990791+00:00",
+      "equity": 1001.208009219402
     }
   ]
 }
