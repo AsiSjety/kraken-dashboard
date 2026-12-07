@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07T19:03:51.703112+00:00",
-  "cash_usd": 905.68,
-  "equity": 1005.72,
+  "updated_at": "2026-12-07T20:36:22.119098+00:00",
+  "cash_usd": 705.68,
+  "equity": 1005.66,
   "realized_pnl": 5.68,
-  "unrealized_pnl": 0.03,
-  "total_pnl": 5.72,
+  "unrealized_pnl": -0.03,
+  "total_pnl": 5.66,
   "closed_trades": 10,
   "wins": 3,
   "losses": 7,
@@ -15,11 +15,11 @@
   "expectancy_per_trade": 0.5685,
   "average_win": 7.0031,
   "average_loss": -2.1892,
-  "total_fees": 12.053,
+  "total_fees": 12.073,
   "decision_counts": {
-    "BUY": 44,
-    "SELL": 65,
-    "WAIT": 67
+    "BUY": 47,
+    "SELL": 80,
+    "WAIT": 73
   },
   "max_drawdown_pct": 1.32,
   "pair_stats": {
@@ -355,9 +355,9 @@
       "entry_quote_to_usd_rate": 1.0
     },
     "GBPUSD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 76.95445456916589,
+      "entry_price": 1.29934,
+      "entry_quote_to_usd_rate": 1.0
     },
     "AUDUSD": {
       "quantity": 0.0,
@@ -365,9 +365,9 @@
       "entry_quote_to_usd_rate": null
     },
     "EURGBP": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 92.04527787711967,
+      "entry_price": 0.83605,
+      "entry_quote_to_usd_rate": 1.29934
     },
     "USDCAD": {
       "quantity": 0.0,
@@ -609,6 +609,24 @@
       "fee_usd": 0.01000053946156831,
       "proceeds_usd": 99.99539407622153,
       "realized_pnl_usd": -0.004605923778484566
+    },
+    {
+      "time": "2026-12-07T20:36:22.115509+00:00",
+      "pair": "GBPUSD",
+      "side": "BUY",
+      "price": 1.29934,
+      "quantity": 76.95445456916589,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-07T20:36:22.115558+00:00",
+      "pair": "EURGBP",
+      "side": "BUY",
+      "price": 0.83605,
+      "quantity": 92.04527787711967,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.00000000000001
     }
   ],
   "equity_history": [
@@ -715,6 +733,10 @@
     {
       "time": "2026-12-07T19:03:51.673742+00:00",
       "equity": 1005.7169947497408
+    },
+    {
+      "time": "2026-12-07T20:36:22.115770+00:00",
+      "equity": 1005.6567425488381
     }
   ]
 }
