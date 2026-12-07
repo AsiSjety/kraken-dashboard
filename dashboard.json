@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:28:53.778295+00:00",
+  "updated_at": "2026-12-07T11:40:11.775271+00:00",
   "cash_usd": 1017.65,
   "equity": 1017.65,
   "realized_pnl": 17.65,
@@ -9,6 +9,18 @@
   "wins": 3,
   "losses": 1,
   "win_rate_pct": 75.0,
+  "gross_profit": 21.0092,
+  "gross_loss": 3.3585,
+  "profit_factor": 6.2556,
+  "expectancy_per_trade": 4.4127,
+  "average_win": 7.0031,
+  "average_loss": -3.3585,
+  "total_fees": 8.071,
+  "decision_counts": {
+    "BUY": 31,
+    "SELL": 13,
+    "WAIT": 36
+  },
   "max_drawdown_pct": 1.32,
   "pair_stats": {
     "XBTUSD": {
@@ -17,7 +29,10 @@
       "losses": 0,
       "win_rate": 100.0,
       "realized_pnl": 6.36132802699143,
-      "average_pnl": 6.36132802699143
+      "average_pnl": 6.36132802699143,
+      "gross_profit": 6.36132802699143,
+      "gross_loss": 0,
+      "profit_factor": null
     },
     "ETHUSD": {
       "closed_trades": 1,
@@ -25,7 +40,10 @@
       "losses": 0,
       "win_rate": 100.0,
       "realized_pnl": 6.0801378356603095,
-      "average_pnl": 6.0801378356603095
+      "average_pnl": 6.0801378356603095,
+      "gross_profit": 6.0801378356603095,
+      "gross_loss": 0,
+      "profit_factor": null
     },
     "SOLUSD": {
       "closed_trades": 1,
@@ -33,7 +51,10 @@
       "losses": 1,
       "win_rate": 0.0,
       "realized_pnl": -3.3584669586118423,
-      "average_pnl": -3.3584669586118423
+      "average_pnl": -3.3584669586118423,
+      "gross_profit": 0,
+      "gross_loss": 3.3584669586118423,
+      "profit_factor": 0.0
     },
     "XRPUSD": {
       "closed_trades": 1,
@@ -41,7 +62,10 @@
       "losses": 0,
       "win_rate": 100.0,
       "realized_pnl": 8.567707447942894,
-      "average_pnl": 8.567707447942894
+      "average_pnl": 8.567707447942894,
+      "gross_profit": 8.567707447942894,
+      "gross_loss": 0,
+      "profit_factor": null
     },
     "EURUSD": {
       "closed_trades": 0,
@@ -49,7 +73,10 @@
       "losses": 0,
       "win_rate": 0.0,
       "realized_pnl": 0,
-      "average_pnl": 0.0
+      "average_pnl": 0.0,
+      "gross_profit": 0,
+      "gross_loss": 0,
+      "profit_factor": null
     },
     "GBPUSD": {
       "closed_trades": 0,
@@ -57,7 +84,10 @@
       "losses": 0,
       "win_rate": 0.0,
       "realized_pnl": 0,
-      "average_pnl": 0.0
+      "average_pnl": 0.0,
+      "gross_profit": 0,
+      "gross_loss": 0,
+      "profit_factor": null
     },
     "AUDUSD": {
       "closed_trades": 0,
@@ -65,7 +95,10 @@
       "losses": 0,
       "win_rate": 0.0,
       "realized_pnl": 0,
-      "average_pnl": 0.0
+      "average_pnl": 0.0,
+      "gross_profit": 0,
+      "gross_loss": 0,
+      "profit_factor": null
     },
     "EURGBP": {
       "closed_trades": 0,
@@ -73,7 +106,10 @@
       "losses": 0,
       "win_rate": 0.0,
       "realized_pnl": 0,
-      "average_pnl": 0.0
+      "average_pnl": 0.0,
+      "gross_profit": 0,
+      "gross_loss": 0,
+      "profit_factor": null
     }
   },
   "positions": {
@@ -263,6 +299,10 @@
     },
     {
       "time": "2026-12-07T11:28:53.776888+00:00",
+      "equity": 1017.6507063519828
+    },
+    {
+      "time": "2026-12-07T11:40:11.774176+00:00",
       "equity": 1017.6507063519828
     }
   ]
