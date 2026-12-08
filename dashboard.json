@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T04:13:43.126349+00:00",
-  "cash_usd": 699.77,
-  "equity": 998.94,
+  "updated_at": "2026-12-08T05:26:22.361581+00:00",
+  "cash_usd": 599.77,
+  "equity": 998.71,
   "realized_pnl": -0.23,
-  "unrealized_pnl": -0.84,
-  "total_pnl": -1.06,
+  "unrealized_pnl": -1.06,
+  "total_pnl": -1.29,
   "closed_trades": 20,
   "wins": 3,
   "losses": 17,
@@ -15,13 +15,13 @@
   "expectancy_per_trade": -0.0114,
   "average_win": 7.0031,
   "average_loss": -1.2492,
-  "total_fees": 17.3183,
+  "total_fees": 17.7167,
   "decision_counts": {
-    "BUY": 59,
-    "SELL": 182,
-    "WAIT": 127
+    "BUY": 61,
+    "SELL": 191,
+    "WAIT": 140
   },
-  "max_drawdown_pct": 1.84,
+  "max_drawdown_pct": 1.86,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 4,
@@ -295,9 +295,9 @@
       "entry_quote_to_usd_rate": null
     },
     "ETHUSD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 0.06885029698162501,
+      "entry_price": 1446.64,
+      "entry_quote_to_usd_rate": 1.0
     },
     "SOLUSD": {
       "quantity": 0.0,
@@ -817,6 +817,15 @@
       "quantity": 92.04875926307551,
       "fee_usd": 0.009999000099990003,
       "total_usd": 100.00000000000003
+    },
+    {
+      "time": "2026-12-08T05:26:22.212095+00:00",
+      "pair": "ETHUSD",
+      "side": "BUY",
+      "price": 1446.64,
+      "quantity": 0.06885029698162501,
+      "fee_usd": 0.39840637450199207,
+      "total_usd": 100.0
     }
   ],
   "equity_history": [
@@ -955,6 +964,10 @@
     {
       "time": "2026-12-08T04:13:43.121990+00:00",
       "equity": 998.9352531551931
+    },
+    {
+      "time": "2026-12-08T05:26:22.212498+00:00",
+      "equity": 998.7074503778512
     }
   ]
 }
