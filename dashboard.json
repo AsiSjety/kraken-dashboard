@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-08T02:05:53.015532+00:00",
-  "cash_usd": 801.64,
-  "equity": 1001.58,
-  "realized_pnl": 1.64,
-  "unrealized_pnl": -0.05,
-  "total_pnl": 1.58,
-  "closed_trades": 16,
+  "updated_at": "2026-12-08T03:05:06.932240+00:00",
+  "cash_usd": 601.55,
+  "equity": 999.91,
+  "realized_pnl": 1.55,
+  "unrealized_pnl": -1.63,
+  "total_pnl": -0.09,
+  "closed_trades": 17,
   "wins": 3,
-  "losses": 13,
-  "win_rate_pct": 18.75,
+  "losses": 14,
+  "win_rate_pct": 17.65,
   "gross_profit": 21.0092,
-  "gross_loss": 19.3719,
-  "profit_factor": 1.0845,
-  "expectancy_per_trade": 0.1023,
+  "gross_loss": 19.4619,
+  "profit_factor": 1.0795,
+  "expectancy_per_trade": 0.091,
   "average_win": 7.0031,
-  "average_loss": -1.4901,
-  "total_fees": 14.8957,
+  "average_loss": -1.3901,
+  "total_fees": 16.1038,
   "decision_counts": {
-    "BUY": 52,
-    "SELL": 156,
-    "WAIT": 112
+    "BUY": 57,
+    "SELL": 169,
+    "WAIT": 118
   },
-  "max_drawdown_pct": 1.62,
+  "max_drawdown_pct": 1.74,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 4,
@@ -101,15 +101,15 @@
       "profit_factor": null
     },
     "LTCUSD": {
-      "closed_trades": 0,
+      "closed_trades": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
+      "realized_pnl": -0.09003598033059745,
+      "average_pnl": -0.09003598033059745,
       "gross_profit": 0,
-      "gross_loss": 0,
-      "profit_factor": null
+      "gross_loss": 0.09003598033059745,
+      "profit_factor": 0.0
     },
     "BCHUSD": {
       "closed_trades": 0,
@@ -300,14 +300,14 @@
       "entry_quote_to_usd_rate": null
     },
     "SOLUSD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 1.6787728573318392,
+      "entry_price": 59.33,
+      "entry_quote_to_usd_rate": 1.0
     },
     "XRPUSD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 126.53927434888962,
+      "entry_price": 0.78712,
+      "entry_quote_to_usd_rate": 1.0
     },
     "ADAUSD": {
       "quantity": 0.0,
@@ -325,9 +325,9 @@
       "entry_quote_to_usd_rate": null
     },
     "LTCUSD": {
-      "quantity": 2.838460918366999,
-      "entry_price": 35.09,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "BCHUSD": {
       "quantity": 0.0,
@@ -375,9 +375,9 @@
       "entry_quote_to_usd_rate": 0.7005303014381887
     },
     "USDCHF": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 99.99000099990003,
+      "entry_price": 0.85378,
+      "entry_quote_to_usd_rate": 1.1712619175900114
     },
     "USDJPY": {
       "quantity": 0.0,
@@ -732,6 +732,43 @@
       "quantity": 99.9900009999,
       "fee_usd": 0.009999000099990002,
       "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-08T03:05:06.929085+00:00",
+      "pair": "SOLUSD",
+      "side": "BUY",
+      "price": 59.33,
+      "quantity": 1.6787728573318392,
+      "fee_usd": 0.39840637450199207,
+      "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-08T03:05:06.929099+00:00",
+      "pair": "XRPUSD",
+      "side": "BUY",
+      "price": 0.78712,
+      "quantity": 126.53927434888962,
+      "fee_usd": 0.398406374501992,
+      "total_usd": 99.99999999999999
+    },
+    {
+      "time": "2026-12-08T03:05:06.929132+00:00",
+      "pair": "LTCUSD",
+      "side": "SELL",
+      "price": 35.34,
+      "quantity": 2.838460918366999,
+      "fee_usd": 0.401244835420359,
+      "proceeds_usd": 99.90996401966939,
+      "realized_pnl_usd": -0.09003598033059745
+    },
+    {
+      "time": "2026-12-08T03:05:06.929196+00:00",
+      "pair": "USDCHF",
+      "side": "BUY",
+      "price": 0.85378,
+      "quantity": 99.99000099990003,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.00000000000001
     }
   ],
   "equity_history": [
@@ -862,6 +899,10 @@
     {
       "time": "2026-12-08T02:05:53.012660+00:00",
       "equity": 1001.5838062096591
+    },
+    {
+      "time": "2026-12-08T03:05:06.929339+00:00",
+      "equity": 999.9136405699572
     }
   ]
 }
