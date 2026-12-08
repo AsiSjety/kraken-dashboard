@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07T23:41:46.994260+00:00",
+  "updated_at": "2026-12-08T00:39:24.981357+00:00",
   "cash_usd": 901.64,
-  "equity": 1001.21,
+  "equity": 1001.35,
   "realized_pnl": 1.64,
-  "unrealized_pnl": -0.43,
-  "total_pnl": 1.21,
+  "unrealized_pnl": -0.29,
+  "total_pnl": 1.35,
   "closed_trades": 16,
   "wins": 3,
   "losses": 13,
@@ -18,8 +18,8 @@
   "total_fees": 14.8857,
   "decision_counts": {
     "BUY": 51,
-    "SELL": 122,
-    "WAIT": 99
+    "SELL": 139,
+    "WAIT": 106
   },
   "max_drawdown_pct": 1.62,
   "pair_stats": {
@@ -845,6 +845,10 @@
     {
       "time": "2026-12-07T23:41:46.990791+00:00",
       "equity": 1001.208009219402
+    },
+    {
+      "time": "2026-12-08T00:39:24.976766+00:00",
+      "equity": 1001.3493645731367
     }
   ]
 }
