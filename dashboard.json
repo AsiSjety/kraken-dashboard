@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T14:54:55.034979+00:00",
-  "cash_usd": 893.86,
-  "equity": 993.85,
+  "updated_at": "2026-12-08T15:58:08.155252+00:00",
+  "cash_usd": 793.86,
+  "equity": 993.9,
   "realized_pnl": -6.14,
-  "unrealized_pnl": -0.02,
-  "total_pnl": -6.15,
+  "unrealized_pnl": 0.04,
+  "total_pnl": -6.1,
   "closed_trades": 32,
   "wins": 5,
   "losses": 27,
@@ -15,11 +15,11 @@
   "expectancy_per_trade": -0.1918,
   "average_win": 4.3112,
   "average_loss": -1.0257,
-  "total_fees": 21.8075,
+  "total_fees": 21.8175,
   "decision_counts": {
-    "BUY": 74,
-    "SELL": 278,
-    "WAIT": 232
+    "BUY": 75,
+    "SELL": 296,
+    "WAIT": 237
   },
   "max_drawdown_pct": 2.34,
   "pair_stats": {
@@ -350,9 +350,9 @@
       "entry_quote_to_usd_rate": null
     },
     "EURUSD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 92.07182412513814,
+      "entry_price": 1.086,
+      "entry_quote_to_usd_rate": 1.0
     },
     "GBPUSD": {
       "quantity": 76.95860059872084,
@@ -411,15 +411,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-07T17:55:38.051326+00:00",
-      "pair": "GBPUSD",
-      "side": "BUY",
-      "price": 1.29911,
-      "quantity": 76.9680789154883,
-      "fee_usd": 0.009999000099990002,
-      "total_usd": 100.00000000000001
-    },
     {
       "time": "2026-12-07T18:28:09.773386+00:00",
       "pair": "XBTUSD",
@@ -885,6 +876,15 @@
       "fee_usd": 0.3951849211610478,
       "proceeds_usd": 98.4010453691009,
       "realized_pnl_usd": -1.598954630899101
+    },
+    {
+      "time": "2026-12-08T15:58:08.149314+00:00",
+      "pair": "EURUSD",
+      "side": "BUY",
+      "price": 1.086,
+      "quantity": 92.07182412513814,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.00000000000001
     }
   ],
   "equity_history": [
@@ -1059,6 +1059,10 @@
     {
       "time": "2026-12-08T14:54:55.028298+00:00",
       "equity": 993.8463675392269
+    },
+    {
+      "time": "2026-12-08T15:58:08.149564+00:00",
+      "equity": 993.9017814256708
     }
   ]
 }
