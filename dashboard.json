@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:19:01.316235+00:00",
+  "updated_at": "2026-12-08T23:25:22.460254+00:00",
   "cash_usd": 992.04,
   "equity": 992.04,
   "realized_pnl": -7.96,
@@ -18,8 +18,8 @@
   "total_fees": 24.2695,
   "decision_counts": {
     "BUY": 82,
-    "SELL": 372,
-    "WAIT": 322
+    "SELL": 392,
+    "WAIT": 326
   },
   "max_drawdown_pct": 2.52,
   "pair_stats": {
@@ -1092,6 +1092,10 @@
     {
       "time": "2026-12-08T22:19:01.307437+00:00",
       "equity": 992.0366806367321
+    },
+    {
+      "time": "2026-12-08T23:25:22.451503+00:00",
+      "equity": 992.0366806367321
     }
   ],
   "gold_scalper": {
@@ -1115,18 +1119,18 @@
     "max_drawdown_pct": 0.0,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3760.02,
-    "last_spread_pct": 0.004787208578685514,
-    "last_signal": "WAIT",
+    "last_price": 3756.96,
+    "last_spread_pct": 0.03886120693326616,
+    "last_signal": "WIDE_SPREAD",
     "last_action": "NONE",
-    "samples": 176,
-    "decisions": 1390,
+    "samples": 181,
+    "decisions": 1571,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-08T22:22:32.433989+00:00",
+    "updated_at": "2026-12-08T23:28:53.311652+00:00",
     "trades": []
   }
 }
