@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T15:58:08.155252+00:00",
-  "cash_usd": 793.86,
-  "equity": 993.9,
+  "updated_at": "2026-12-08T17:10:10.607915+00:00",
+  "cash_usd": 893.86,
+  "equity": 993.95,
   "realized_pnl": -6.14,
-  "unrealized_pnl": 0.04,
-  "total_pnl": -6.1,
-  "closed_trades": 32,
+  "unrealized_pnl": 0.09,
+  "total_pnl": -6.05,
+  "closed_trades": 33,
   "wins": 5,
-  "losses": 27,
-  "win_rate_pct": 15.62,
+  "losses": 28,
+  "win_rate_pct": 15.15,
   "gross_profit": 21.5561,
-  "gross_loss": 27.6928,
-  "profit_factor": 0.7784,
-  "expectancy_per_trade": -0.1918,
+  "gross_loss": 27.6953,
+  "profit_factor": 0.7783,
+  "expectancy_per_trade": -0.186,
   "average_win": 4.3112,
-  "average_loss": -1.0257,
-  "total_fees": 21.8175,
+  "average_loss": -0.9891,
+  "total_fees": 21.8275,
   "decision_counts": {
     "BUY": 75,
-    "SELL": 296,
-    "WAIT": 237
+    "SELL": 313,
+    "WAIT": 244
   },
   "max_drawdown_pct": 2.34,
   "pair_stats": {
@@ -156,14 +156,14 @@
       "profit_factor": 0.0
     },
     "EURUSD": {
-      "closed_trades": 1,
+      "closed_trades": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "win_rate": 0.0,
-      "realized_pnl": -0.017235791040505433,
-      "average_pnl": -0.017235791040505433,
+      "realized_pnl": -0.01974189402137938,
+      "average_pnl": -0.00987094701068969,
       "gross_profit": 0,
-      "gross_loss": 0.017235791040505433,
+      "gross_loss": 0.01974189402137938,
       "profit_factor": 0.0
     },
     "GBPUSD": {
@@ -350,9 +350,9 @@
       "entry_quote_to_usd_rate": null
     },
     "EURUSD": {
-      "quantity": 92.07182412513814,
-      "entry_price": 1.086,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "GBPUSD": {
       "quantity": 76.95860059872084,
@@ -411,15 +411,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-07T18:28:09.773386+00:00",
-      "pair": "XBTUSD",
-      "side": "BUY",
-      "price": 48132.2,
-      "quantity": 0.002069333910053935,
-      "fee_usd": 0.398406374501992,
-      "total_usd": 99.99999999999999
-    },
     {
       "time": "2026-12-07T18:28:09.773437+00:00",
       "pair": "SOLUSD",
@@ -885,6 +876,16 @@
       "quantity": 92.07182412513814,
       "fee_usd": 0.009999000099990002,
       "total_usd": 100.00000000000001
+    },
+    {
+      "time": "2026-12-08T17:10:10.597812+00:00",
+      "pair": "EURUSD",
+      "side": "SELL",
+      "price": 1.08619,
+      "quantity": 92.07182412513814,
+      "fee_usd": 0.01000074946464838,
+      "proceeds_usd": 99.99749389701914,
+      "realized_pnl_usd": -0.0025061029808739477
     }
   ],
   "equity_history": [
@@ -1063,6 +1064,10 @@
     {
       "time": "2026-12-08T15:58:08.149564+00:00",
       "equity": 993.9017814256708
+    },
+    {
+      "time": "2026-12-08T17:10:10.598346+00:00",
+      "equity": 993.9515927028801
     }
   ]
 }
