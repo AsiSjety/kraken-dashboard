@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T05:26:22.361581+00:00",
-  "cash_usd": 599.77,
-  "equity": 998.71,
-  "realized_pnl": -0.23,
-  "unrealized_pnl": -1.06,
-  "total_pnl": -1.29,
-  "closed_trades": 20,
+  "updated_at": "2026-12-08T06:29:06.376205+00:00",
+  "cash_usd": 699.75,
+  "equity": 999.89,
+  "realized_pnl": -0.25,
+  "unrealized_pnl": 0.14,
+  "total_pnl": -0.11,
+  "closed_trades": 21,
   "wins": 3,
-  "losses": 17,
-  "win_rate_pct": 15.0,
+  "losses": 18,
+  "win_rate_pct": 14.29,
   "gross_profit": 21.0092,
-  "gross_loss": 21.2371,
-  "profit_factor": 0.9893,
-  "expectancy_per_trade": -0.0114,
+  "gross_loss": 21.2571,
+  "profit_factor": 0.9883,
+  "expectancy_per_trade": -0.0118,
   "average_win": 7.0031,
-  "average_loss": -1.2492,
-  "total_fees": 17.7167,
+  "average_loss": -1.181,
+  "total_fees": 17.7267,
   "decision_counts": {
-    "BUY": 61,
-    "SELL": 191,
-    "WAIT": 140
+    "BUY": 62,
+    "SELL": 196,
+    "WAIT": 158
   },
   "max_drawdown_pct": 1.86,
   "pair_stats": {
@@ -211,15 +211,15 @@
       "profit_factor": 0.0
     },
     "USDCHF": {
-      "closed_trades": 0,
+      "closed_trades": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
+      "realized_pnl": -0.019998000199976218,
+      "average_pnl": -0.019998000199976218,
       "gross_profit": 0,
-      "gross_loss": 0,
-      "profit_factor": null
+      "gross_loss": 0.019998000199976218,
+      "profit_factor": 0.0
     },
     "USDJPY": {
       "closed_trades": 0,
@@ -375,9 +375,9 @@
       "entry_quote_to_usd_rate": null
     },
     "USDCHF": {
-      "quantity": 99.99000099990003,
-      "entry_price": 0.85378,
-      "entry_quote_to_usd_rate": 1.1712619175900114
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "USDJPY": {
       "quantity": 0.0,
@@ -826,6 +826,16 @@
       "quantity": 0.06885029698162501,
       "fee_usd": 0.39840637450199207,
       "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-08T06:29:06.372276+00:00",
+      "pair": "USDCHF",
+      "side": "SELL",
+      "price": 0.85366,
+      "quantity": 99.99000099990003,
+      "fee_usd": 0.009999000099990003,
+      "proceeds_usd": 99.98000199980004,
+      "realized_pnl_usd": -0.019998000199976218
     }
   ],
   "equity_history": [
@@ -968,6 +978,10 @@
     {
       "time": "2026-12-08T05:26:22.212498+00:00",
       "equity": 998.7074503778512
+    },
+    {
+      "time": "2026-12-08T06:29:06.372446+00:00",
+      "equity": 999.8882390495137
     }
   ]
 }
