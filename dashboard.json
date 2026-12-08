@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T00:39:24.981357+00:00",
-  "cash_usd": 901.64,
-  "equity": 1001.35,
+  "updated_at": "2026-12-08T02:05:53.015532+00:00",
+  "cash_usd": 801.64,
+  "equity": 1001.58,
   "realized_pnl": 1.64,
-  "unrealized_pnl": -0.29,
-  "total_pnl": 1.35,
+  "unrealized_pnl": -0.05,
+  "total_pnl": 1.58,
   "closed_trades": 16,
   "wins": 3,
   "losses": 13,
@@ -15,11 +15,11 @@
   "expectancy_per_trade": 0.1023,
   "average_win": 7.0031,
   "average_loss": -1.4901,
-  "total_fees": 14.8857,
+  "total_fees": 14.8957,
   "decision_counts": {
-    "BUY": 51,
-    "SELL": 139,
-    "WAIT": 106
+    "BUY": 52,
+    "SELL": 156,
+    "WAIT": 112
   },
   "max_drawdown_pct": 1.62,
   "pair_stats": {
@@ -370,9 +370,9 @@
       "entry_quote_to_usd_rate": null
     },
     "USDCAD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 99.9900009999,
+      "entry_price": 1.42749,
+      "entry_quote_to_usd_rate": 0.7005303014381887
     },
     "USDCHF": {
       "quantity": 0.0,
@@ -723,6 +723,15 @@
       "fee_usd": 0.39432630539843905,
       "proceeds_usd": 98.18725004421132,
       "realized_pnl_usd": -1.8127499557886608
+    },
+    {
+      "time": "2026-12-08T02:05:53.012492+00:00",
+      "pair": "USDCAD",
+      "side": "BUY",
+      "price": 1.42749,
+      "quantity": 99.9900009999,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.0
     }
   ],
   "equity_history": [
@@ -849,6 +858,10 @@
     {
       "time": "2026-12-08T00:39:24.976766+00:00",
       "equity": 1001.3493645731367
+    },
+    {
+      "time": "2026-12-08T02:05:53.012660+00:00",
+      "equity": 1001.5838062096591
     }
   ]
 }
