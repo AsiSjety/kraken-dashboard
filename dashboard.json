@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T21:15:20.559328+00:00",
-  "cash_usd": 892.06,
+  "updated_at": "2026-12-08T22:19:01.316235+00:00",
+  "cash_usd": 992.04,
   "equity": 992.04,
-  "realized_pnl": -7.94,
-  "unrealized_pnl": -0.02,
+  "realized_pnl": -7.96,
+  "unrealized_pnl": 0.0,
   "total_pnl": -7.96,
-  "closed_trades": 38,
+  "closed_trades": 39,
   "wins": 7,
-  "losses": 31,
-  "win_rate_pct": 18.42,
+  "losses": 32,
+  "win_rate_pct": 17.95,
   "gross_profit": 21.7551,
-  "gross_loss": 29.6985,
-  "profit_factor": 0.7325,
-  "expectancy_per_trade": -0.209,
+  "gross_loss": 29.7185,
+  "profit_factor": 0.732,
+  "expectancy_per_trade": -0.2042,
   "average_win": 3.1079,
-  "average_loss": -0.958,
-  "total_fees": 24.2595,
+  "average_loss": -0.9287,
+  "total_fees": 24.2695,
   "decision_counts": {
     "BUY": 82,
-    "SELL": 354,
-    "WAIT": 316
+    "SELL": 372,
+    "WAIT": 322
   },
   "max_drawdown_pct": 2.52,
   "pair_stats": {
@@ -200,14 +200,14 @@
       "profit_factor": 0.0
     },
     "USDCAD": {
-      "closed_trades": 1,
+      "closed_trades": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "win_rate": 0.0,
-      "realized_pnl": -0.01999800020000464,
-      "average_pnl": -0.01999800020000464,
+      "realized_pnl": -0.03999600039999507,
+      "average_pnl": -0.019998000199997534,
       "gross_profit": 0,
-      "gross_loss": 0.01999800020000464,
+      "gross_loss": 0.03999600039999507,
       "profit_factor": 0.0
     },
     "USDCHF": {
@@ -370,9 +370,9 @@
       "entry_quote_to_usd_rate": null
     },
     "USDCAD": {
-      "quantity": 99.9900009999,
-      "entry_price": 1.42597,
-      "entry_quote_to_usd_rate": 0.7012770254633688
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "USDCHF": {
       "quantity": 0.0,
@@ -411,15 +411,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-07T22:43:14.846592+00:00",
-      "pair": "XBTUSD",
-      "side": "BUY",
-      "price": 47774.8,
-      "quantity": 0.002084814455015992,
-      "fee_usd": 0.39840637450199207,
-      "total_usd": 100.0
-    },
     {
       "time": "2026-12-07T22:43:14.846674+00:00",
       "pair": "ADAUSD",
@@ -885,6 +876,16 @@
       "quantity": 99.9900009999,
       "fee_usd": 0.009999000099990002,
       "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-08T22:19:01.307131+00:00",
+      "pair": "USDCAD",
+      "side": "SELL",
+      "price": 1.42534,
+      "quantity": 99.9900009999,
+      "fee_usd": 0.009999000099990002,
+      "proceeds_usd": 99.98000199980001,
+      "realized_pnl_usd": -0.01999800019999043
     }
   ],
   "equity_history": [
@@ -1087,6 +1088,10 @@
     {
       "time": "2026-12-08T21:15:20.548545+00:00",
       "equity": 992.0366806367321
+    },
+    {
+      "time": "2026-12-08T22:19:01.307437+00:00",
+      "equity": 992.0366806367321
     }
   ],
   "gold_scalper": {
@@ -1110,18 +1115,18 @@
     "max_drawdown_pct": 0.0,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3760.21,
-    "last_spread_pct": 0.011169588932534958,
-    "last_signal": "SELL",
+    "last_price": 3760.02,
+    "last_spread_pct": 0.004787208578685514,
+    "last_signal": "WAIT",
     "last_action": "NONE",
-    "samples": 190,
-    "decisions": 1214,
+    "samples": 176,
+    "decisions": 1390,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-08T21:18:51.204955+00:00",
+    "updated_at": "2026-12-08T22:22:32.433989+00:00",
     "trades": []
   }
 }
