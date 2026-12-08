@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-08T19:07:30.125446+00:00",
-  "cash_usd": 593.15,
-  "equity": 992.62,
-  "realized_pnl": -6.85,
-  "unrealized_pnl": -0.53,
-  "total_pnl": -7.38,
-  "closed_trades": 34,
+  "updated_at": "2026-12-08T20:17:17.265602+00:00",
+  "cash_usd": 791.86,
+  "equity": 992.08,
+  "realized_pnl": -8.14,
+  "unrealized_pnl": 0.23,
+  "total_pnl": -7.92,
+  "closed_trades": 36,
   "wins": 5,
-  "losses": 29,
-  "win_rate_pct": 14.71,
+  "losses": 31,
+  "win_rate_pct": 13.89,
   "gross_profit": 21.5561,
-  "gross_loss": 28.4099,
-  "profit_factor": 0.7588,
-  "expectancy_per_trade": -0.2016,
+  "gross_loss": 29.6985,
+  "profit_factor": 0.7258,
+  "expectancy_per_trade": -0.2262,
   "average_win": 4.3112,
-  "average_loss": -0.9797,
-  "total_fees": 23.4314,
+  "average_loss": -0.958,
+  "total_fees": 24.2295,
   "decision_counts": {
     "BUY": 81,
-    "SELL": 331,
-    "WAIT": 292
+    "SELL": 340,
+    "WAIT": 307
   },
-  "max_drawdown_pct": 2.47,
+  "max_drawdown_pct": 2.51,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 4,
@@ -79,15 +79,15 @@
       "profit_factor": 0.0
     },
     "DOTUSD": {
-      "closed_trades": 0,
+      "closed_trades": 1,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
+      "realized_pnl": -0.21536090465139068,
+      "average_pnl": -0.21536090465139068,
       "gross_profit": 0,
-      "gross_loss": 0,
-      "profit_factor": null
+      "gross_loss": 0.21536090465139068,
+      "profit_factor": 0.0
     },
     "LINKUSD": {
       "closed_trades": 1,
@@ -134,15 +134,15 @@
       "profit_factor": null
     },
     "AVAXUSD": {
-      "closed_trades": 1,
+      "closed_trades": 2,
       "wins": 1,
-      "losses": 0,
-      "win_rate": 100.0,
-      "realized_pnl": 0.45869995952020304,
-      "average_pnl": 0.45869995952020304,
+      "losses": 1,
+      "win_rate": 50.0,
+      "realized_pnl": -0.6144447873974173,
+      "average_pnl": -0.30722239369870863,
       "gross_profit": 0.45869995952020304,
-      "gross_loss": 0,
-      "profit_factor": null
+      "gross_loss": 1.0731447469176203,
+      "profit_factor": 0.42743531181391975
     },
     "XLMUSD": {
       "closed_trades": 1,
@@ -315,9 +315,9 @@
       "entry_quote_to_usd_rate": null
     },
     "DOTUSD": {
-      "quantity": 188.3183846199622,
-      "entry_price": 0.5289,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "LINKUSD": {
       "quantity": 0.0,
@@ -340,9 +340,9 @@
       "entry_quote_to_usd_rate": null
     },
     "AVAXUSD": {
-      "quantity": 17.340110310845755,
-      "entry_price": 5.744,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "XLMUSD": {
       "quantity": 0.0,
@@ -411,24 +411,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-07T20:36:22.115558+00:00",
-      "pair": "EURGBP",
-      "side": "BUY",
-      "price": 0.83605,
-      "quantity": 92.04527787711967,
-      "fee_usd": 0.009999000099990002,
-      "total_usd": 100.00000000000001
-    },
-    {
-      "time": "2026-12-07T21:39:27.260677+00:00",
-      "pair": "ADAUSD",
-      "side": "BUY",
-      "price": 0.130726,
-      "quantity": 761.911124225464,
-      "fee_usd": 0.3984063745019921,
-      "total_usd": 100.00000000000001
-    },
     {
       "time": "2026-12-07T21:39:27.260758+00:00",
       "pair": "EURUSD",
@@ -884,6 +866,26 @@
       "quantity": 17.340110310845755,
       "fee_usd": 0.39840637450199207,
       "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-08T20:17:17.254684+00:00",
+      "pair": "DOTUSD",
+      "side": "SELL",
+      "price": 0.532,
+      "quantity": 188.3183846199622,
+      "fee_usd": 0.4007415224712796,
+      "proceeds_usd": 99.78463909534861,
+      "realized_pnl_usd": -0.21536090465139068
+    },
+    {
+      "time": "2026-12-08T20:17:17.254752+00:00",
+      "pair": "AVAXUSD",
+      "side": "SELL",
+      "price": 5.728,
+      "quantity": 17.340110310845755,
+      "fee_usd": 0.39729660744209794,
+      "proceeds_usd": 98.92685525308238,
+      "realized_pnl_usd": -1.0731447469176203
     }
   ],
   "equity_history": [
@@ -1078,6 +1080,10 @@
     {
       "time": "2026-12-08T19:07:30.114952+00:00",
       "equity": 992.6183105481043
+    },
+    {
+      "time": "2026-12-08T20:17:17.255214+00:00",
+      "equity": 992.0848878635925
     }
   ],
   "gold_scalper": {
@@ -1101,18 +1107,18 @@
     "max_drawdown_pct": 0.0,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3769.9049999999997,
-    "last_spread_pct": 0.016711296438495254,
+    "last_price": 3765.6549999999997,
+    "last_spread_pct": 0.024696898680304925,
     "last_signal": "SELL",
     "last_action": "NONE",
-    "samples": 187,
-    "decisions": 848,
+    "samples": 176,
+    "decisions": 1024,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-08T19:11:02.004069+00:00",
+    "updated_at": "2026-12-08T20:20:49.399627+00:00",
     "trades": []
   }
 }
