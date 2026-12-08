@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-08T20:17:17.265602+00:00",
-  "cash_usd": 791.86,
-  "equity": 992.08,
-  "realized_pnl": -8.14,
-  "unrealized_pnl": 0.23,
-  "total_pnl": -7.92,
-  "closed_trades": 36,
-  "wins": 5,
+  "updated_at": "2026-12-08T21:15:20.559328+00:00",
+  "cash_usd": 892.06,
+  "equity": 992.04,
+  "realized_pnl": -7.94,
+  "unrealized_pnl": -0.02,
+  "total_pnl": -7.96,
+  "closed_trades": 38,
+  "wins": 7,
   "losses": 31,
-  "win_rate_pct": 13.89,
-  "gross_profit": 21.5561,
+  "win_rate_pct": 18.42,
+  "gross_profit": 21.7551,
   "gross_loss": 29.6985,
-  "profit_factor": 0.7258,
-  "expectancy_per_trade": -0.2262,
-  "average_win": 4.3112,
+  "profit_factor": 0.7325,
+  "expectancy_per_trade": -0.209,
+  "average_win": 3.1079,
   "average_loss": -0.958,
-  "total_fees": 24.2295,
+  "total_fees": 24.2595,
   "decision_counts": {
-    "BUY": 81,
-    "SELL": 340,
-    "WAIT": 307
+    "BUY": 82,
+    "SELL": 354,
+    "WAIT": 316
   },
-  "max_drawdown_pct": 2.51,
+  "max_drawdown_pct": 2.52,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 4,
@@ -167,24 +167,24 @@
       "profit_factor": 0.0
     },
     "GBPUSD": {
-      "closed_trades": 4,
-      "wins": 0,
+      "closed_trades": 5,
+      "wins": 1,
       "losses": 4,
-      "win_rate": 0.0,
-      "realized_pnl": -0.26697877943541926,
-      "average_pnl": -0.06674469485885481,
-      "gross_profit": 0,
+      "win_rate": 20.0,
+      "realized_pnl": -0.1392310425371761,
+      "average_pnl": -0.027846208507435223,
+      "gross_profit": 0.12774773689824315,
       "gross_loss": 0.26697877943541926,
-      "profit_factor": 0.0
+      "profit_factor": 0.4784939730730346
     },
     "AUDUSD": {
-      "closed_trades": 0,
-      "wins": 0,
+      "closed_trades": 1,
+      "wins": 1,
       "losses": 0,
-      "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
-      "gross_profit": 0,
+      "win_rate": 100.0,
+      "realized_pnl": 0.07129265311510835,
+      "average_pnl": 0.07129265311510835,
+      "gross_profit": 0.07129265311510835,
       "gross_loss": 0,
       "profit_factor": null
     },
@@ -355,14 +355,14 @@
       "entry_quote_to_usd_rate": null
     },
     "GBPUSD": {
-      "quantity": 76.95860059872084,
-      "entry_price": 1.29927,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "AUDUSD": {
-      "quantity": 152.16630548903535,
-      "entry_price": 0.65711,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "EURGBP": {
       "quantity": 0.0,
@@ -370,9 +370,9 @@
       "entry_quote_to_usd_rate": null
     },
     "USDCAD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 99.9900009999,
+      "entry_price": 1.42597,
+      "entry_quote_to_usd_rate": 0.7012770254633688
     },
     "USDCHF": {
       "quantity": 0.0,
@@ -411,36 +411,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-07T21:39:27.260758+00:00",
-      "pair": "EURUSD",
-      "side": "SELL",
-      "price": 1.0859,
-      "quantity": 92.08284693370295,
-      "fee_usd": 0.009999276348530805,
-      "proceeds_usd": 99.98276420895951,
-      "realized_pnl_usd": -0.017235791040505433
-    },
-    {
-      "time": "2026-12-07T21:39:27.260773+00:00",
-      "pair": "GBPUSD",
-      "side": "SELL",
-      "price": 1.29894,
-      "quantity": 76.95445456916589,
-      "fee_usd": 0.009995921921807234,
-      "proceeds_usd": 99.94922329615052,
-      "realized_pnl_usd": -0.05077670384947908
-    },
-    {
-      "time": "2026-12-07T21:39:27.260796+00:00",
-      "pair": "EURGBP",
-      "side": "SELL",
-      "price": 0.83602,
-      "quantity": 92.04527787711967,
-      "fee_usd": 0.0099955632379275,
-      "proceeds_usd": 99.94563681603707,
-      "realized_pnl_usd": -0.05436318396294837
-    },
     {
       "time": "2026-12-07T22:43:14.846592+00:00",
       "pair": "XBTUSD",
@@ -886,6 +856,35 @@
       "fee_usd": 0.39729660744209794,
       "proceeds_usd": 98.92685525308238,
       "realized_pnl_usd": -1.0731447469176203
+    },
+    {
+      "time": "2026-12-08T21:15:20.548065+00:00",
+      "pair": "GBPUSD",
+      "side": "SELL",
+      "price": 1.30119,
+      "quantity": 76.95860059872084,
+      "fee_usd": 0.010013776151304957,
+      "proceeds_usd": 100.12774773689826,
+      "realized_pnl_usd": 0.12774773689824315
+    },
+    {
+      "time": "2026-12-08T21:15:20.548085+00:00",
+      "pair": "AUDUSD",
+      "side": "SELL",
+      "price": 0.65771,
+      "quantity": 152.16630548903535,
+      "fee_usd": 0.010008130078319345,
+      "proceeds_usd": 100.07129265311512,
+      "realized_pnl_usd": 0.07129265311510835
+    },
+    {
+      "time": "2026-12-08T21:15:20.548117+00:00",
+      "pair": "USDCAD",
+      "side": "BUY",
+      "price": 1.42597,
+      "quantity": 99.9900009999,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.0
     }
   ],
   "equity_history": [
@@ -1084,6 +1083,10 @@
     {
       "time": "2026-12-08T20:17:17.255214+00:00",
       "equity": 992.0848878635925
+    },
+    {
+      "time": "2026-12-08T21:15:20.548545+00:00",
+      "equity": 992.0366806367321
     }
   ],
   "gold_scalper": {
@@ -1107,18 +1110,18 @@
     "max_drawdown_pct": 0.0,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3765.6549999999997,
-    "last_spread_pct": 0.024696898680304925,
+    "last_price": 3760.21,
+    "last_spread_pct": 0.011169588932534958,
     "last_signal": "SELL",
     "last_action": "NONE",
-    "samples": 176,
-    "decisions": 1024,
+    "samples": 190,
+    "decisions": 1214,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-08T20:20:49.399627+00:00",
+    "updated_at": "2026-12-08T21:18:51.204955+00:00",
     "trades": []
   }
 }
