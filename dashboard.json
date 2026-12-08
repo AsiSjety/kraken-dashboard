@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T06:29:06.376205+00:00",
-  "cash_usd": 699.75,
-  "equity": 999.89,
-  "realized_pnl": -0.25,
-  "unrealized_pnl": 0.14,
-  "total_pnl": -0.11,
-  "closed_trades": 21,
-  "wins": 3,
-  "losses": 18,
-  "win_rate_pct": 14.29,
-  "gross_profit": 21.0092,
-  "gross_loss": 21.2571,
-  "profit_factor": 0.9883,
-  "expectancy_per_trade": -0.0118,
-  "average_win": 7.0031,
-  "average_loss": -1.181,
-  "total_fees": 17.7267,
+  "updated_at": "2026-12-08T07:58:13.543308+00:00",
+  "cash_usd": 699.1,
+  "equity": 999.01,
+  "realized_pnl": -0.9,
+  "unrealized_pnl": -0.09,
+  "total_pnl": -0.99,
+  "closed_trades": 23,
+  "wins": 4,
+  "losses": 19,
+  "win_rate_pct": 17.39,
+  "gross_profit": 21.4679,
+  "gross_loss": 22.3707,
+  "profit_factor": 0.9596,
+  "expectancy_per_trade": -0.0393,
+  "average_win": 5.367,
+  "average_loss": -1.1774,
+  "total_fees": 18.5473,
   "decision_counts": {
-    "BUY": 62,
-    "SELL": 196,
-    "WAIT": 158
+    "BUY": 64,
+    "SELL": 211,
+    "WAIT": 165
   },
   "max_drawdown_pct": 1.86,
   "pair_stats": {
@@ -35,15 +35,15 @@
       "profit_factor": 1.4893945637487913
     },
     "ETHUSD": {
-      "closed_trades": 2,
+      "closed_trades": 3,
       "wins": 1,
-      "losses": 1,
-      "win_rate": 50.0,
-      "realized_pnl": 3.6582021282764288,
-      "average_pnl": 1.8291010641382144,
+      "losses": 2,
+      "win_rate": 33.33333333333333,
+      "realized_pnl": 2.544573360705556,
+      "average_pnl": 0.8481911202351853,
       "gross_profit": 6.0801378356603095,
-      "gross_loss": 2.4219357073838808,
-      "profit_factor": 2.5104455981731797
+      "gross_loss": 3.5355644749547537,
+      "profit_factor": 1.719707808676893
     },
     "SOLUSD": {
       "closed_trades": 4,
@@ -134,13 +134,13 @@
       "profit_factor": null
     },
     "AVAXUSD": {
-      "closed_trades": 0,
-      "wins": 0,
+      "closed_trades": 1,
+      "wins": 1,
       "losses": 0,
-      "win_rate": 0.0,
-      "realized_pnl": 0,
-      "average_pnl": 0.0,
-      "gross_profit": 0,
+      "win_rate": 100.0,
+      "realized_pnl": 0.45869995952020304,
+      "average_pnl": 0.45869995952020304,
+      "gross_profit": 0.45869995952020304,
       "gross_loss": 0,
       "profit_factor": null
     },
@@ -295,9 +295,9 @@
       "entry_quote_to_usd_rate": null
     },
     "ETHUSD": {
-      "quantity": 0.06885029698162501,
-      "entry_price": 1446.64,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "SOLUSD": {
       "quantity": 0.0,
@@ -340,9 +340,9 @@
       "entry_quote_to_usd_rate": null
     },
     "AVAXUSD": {
-      "quantity": 17.754294763903385,
-      "entry_price": 5.61,
-      "entry_quote_to_usd_rate": 1.0
+      "quantity": 0.0,
+      "entry_price": null,
+      "entry_quote_to_usd_rate": null
     },
     "XLMUSD": {
       "quantity": 0.0,
@@ -355,9 +355,9 @@
       "entry_quote_to_usd_rate": null
     },
     "GBPUSD": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 76.96630155325832,
+      "entry_price": 1.29914,
+      "entry_quote_to_usd_rate": 1.0
     },
     "AUDUSD": {
       "quantity": 0.0,
@@ -375,9 +375,9 @@
       "entry_quote_to_usd_rate": null
     },
     "USDCHF": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "quantity": 99.99000099990003,
+      "entry_price": 0.8547,
+      "entry_quote_to_usd_rate": 1.1700011700011699
     },
     "USDJPY": {
       "quantity": 0.0,
@@ -836,6 +836,44 @@
       "fee_usd": 0.009999000099990003,
       "proceeds_usd": 99.98000199980004,
       "realized_pnl_usd": -0.019998000199976218
+    },
+    {
+      "time": "2026-12-08T07:58:13.538638+00:00",
+      "pair": "ETHUSD",
+      "side": "SELL",
+      "price": 1442.02,
+      "quantity": 0.06885029698162501,
+      "fee_usd": 0.3971340210137716,
+      "proceeds_usd": 98.88637123242913,
+      "realized_pnl_usd": -1.113628767570873
+    },
+    {
+      "time": "2026-12-08T07:58:13.538714+00:00",
+      "pair": "AVAXUSD",
+      "side": "SELL",
+      "price": 5.681,
+      "quantity": 17.754294763903385,
+      "fee_usd": 0.4034485942149405,
+      "proceeds_usd": 100.45869995952019,
+      "realized_pnl_usd": 0.45869995952020304
+    },
+    {
+      "time": "2026-12-08T07:58:13.538741+00:00",
+      "pair": "GBPUSD",
+      "side": "BUY",
+      "price": 1.29914,
+      "quantity": 76.96630155325832,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.0
+    },
+    {
+      "time": "2026-12-08T07:58:13.538774+00:00",
+      "pair": "USDCHF",
+      "side": "BUY",
+      "price": 0.8547,
+      "quantity": 99.99000099990003,
+      "fee_usd": 0.009999000099990002,
+      "total_usd": 100.00000000000001
     }
   ],
   "equity_history": [
@@ -982,6 +1020,10 @@
     {
       "time": "2026-12-08T06:29:06.372446+00:00",
       "equity": 999.8882390495137
+    },
+    {
+      "time": "2026-12-08T07:58:13.538967+00:00",
+      "equity": 999.0073354221151
     }
   ]
 }
