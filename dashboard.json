@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T19:44:02.304575+00:00",
-  "cash_usd": 368.96,
-  "equity": 992.44,
+  "updated_at": "2026-12-09T20:55:08.416416+00:00",
+  "cash_usd": 120.18,
+  "equity": 989.15,
   "realized_pnl": -8.09,
-  "unrealized_pnl": 0.54,
-  "total_pnl": -7.56,
+  "unrealized_pnl": -2.75,
+  "total_pnl": -10.85,
   "closed_trades": 49,
   "wins": 11,
   "losses": 38,
@@ -15,11 +15,11 @@
   "expectancy_per_trade": -0.1652,
   "average_win": 3.3062,
   "average_loss": -1.1701,
-  "total_fees": 31.2496,
+  "total_fees": 32.2407,
   "decision_counts": {
-    "BUY": 102,
+    "BUY": 105,
     "SELL": 481,
-    "WAIT": 649
+    "WAIT": 670
   },
   "strategy": "adaptive_long_short_paper",
   "short_positions": 3,
@@ -291,15 +291,29 @@
     }
   },
   "positions": {
+    "ETHUSD": {
+      "quantity": 0.16539113986630724,
+      "side": "LONG",
+      "entry_price": 1498.17,
+      "current_price": 1498.17,
+      "entry_quote_to_usd_rate": 1.0,
+      "current_quote_to_usd_rate": 1.0,
+      "market_value_usd": 246.7929,
+      "unrealized_pnl_usd": -1.9823,
+      "leverage": 1,
+      "margin_usd": 247.784,
+      "stop_price": 1465.21026,
+      "take_profit_price": 1546.1114400000001
+    },
     "EURGBP": {
       "quantity": 228.6574893145991,
       "side": "SHORT",
       "entry_price": 0.83333,
-      "current_price": 0.83333,
+      "current_price": 0.83381,
       "entry_quote_to_usd_rate": 1.30216,
-      "current_quote_to_usd_rate": 1.30216,
-      "market_value_usd": 248.0732,
-      "unrealized_pnl_usd": -0.0496,
+      "current_quote_to_usd_rate": 1.3049,
+      "market_value_usd": 247.4079,
+      "unrealized_pnl_usd": -0.715,
       "leverage": 1,
       "margin_usd": 248.1229,
       "stop_price": 0.85166326,
@@ -309,9 +323,9 @@
       "quantity": 249.2964218996351,
       "side": "SHORT",
       "entry_price": 1.42428,
-      "current_price": 1.43269,
+      "current_price": 1.42976,
       "entry_quote_to_usd_rate": 0.7021091358440756,
-      "current_quote_to_usd_rate": 0.6979877014567003,
+      "current_quote_to_usd_rate": 0.6994180841539839,
       "market_value_usd": 124.5984,
       "unrealized_pnl_usd": -0.0499,
       "leverage": 2,
@@ -323,11 +337,11 @@
       "quantity": 229.83559490932691,
       "side": "SHORT",
       "entry_price": 0.92947,
-      "current_price": 0.92907,
+      "current_price": 0.92954,
       "entry_quote_to_usd_rate": 1.1707545513083182,
-      "current_quote_to_usd_rate": 1.168046908763856,
-      "market_value_usd": 250.7386,
-      "unrealized_pnl_usd": 0.6359,
+      "current_quote_to_usd_rate": 1.1704530823881925,
+      "market_value_usd": 250.0983,
+      "unrealized_pnl_usd": -0.0044,
       "leverage": 1,
       "margin_usd": 250.1028,
       "stop_price": 0.9499183400000001,
@@ -1329,6 +1343,20 @@
       "fee_usd": 0.02481228710761277,
       "stop_price": 0.85166326,
       "take_profit_price": 0.80666344
+    },
+    {
+      "time": "2026-12-09T20:55:08.385624+00:00",
+      "pair": "ETHUSD",
+      "side": "OPEN_LONG",
+      "price": 1498.17,
+      "quantity": 0.16539113986630724,
+      "notional_usd": 247.78404401350554,
+      "margin_usd": 247.78404401350554,
+      "leverage": 1,
+      "strength_score": 20.18,
+      "fee_usd": 0.9911361760540222,
+      "stop_price": 1465.21026,
+      "take_profit_price": 1546.1114400000001
     }
   ],
   "equity_history": [
@@ -1611,6 +1639,10 @@
     {
       "time": "2026-12-09T19:44:02.288745+00:00",
       "equity": 992.4418597302956
+    },
+    {
+      "time": "2026-12-09T20:55:08.387169+00:00",
+      "equity": 989.153903701914
     }
   ],
   "gold_scalper": {
@@ -1631,23 +1663,23 @@
     "win_rate_pct": 14.29,
     "total_fees_usd": 0.14,
     "funding_paid_usd": 0.0,
-    "relative_funding_rate": 5.8073479166667e-05,
+    "relative_funding_rate": 4.6616466666667e-05,
     "legacy_funding_refund_usd": 3.8762,
     "max_drawdown_pct": 1.5204,
     "daily_trade_count": 7,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3762.255,
-    "last_spread_pct": 0.06618371163038607,
+    "last_price": 3846.24,
+    "last_spread_pct": 0.09411789175923359,
     "last_signal": "WIDE_SPREAD",
     "last_action": "SELL_TREND_EXIT",
-    "samples": 341,
-    "decisions": 5584,
+    "samples": 298,
+    "decisions": 5882,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-09T19:47:32.663145+00:00",
+    "updated_at": "2026-12-09T20:58:38.972081+00:00",
     "trades": [
       {
         "time": "2026-12-09T01:57:18.433771+00:00",
