@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:25:56.313622+00:00",
+  "updated_at": "2026-12-09T14:29:45.580594+00:00",
   "cash_usd": 566.82,
   "equity": 994.69,
   "realized_pnl": -8.5,
@@ -1269,7 +1269,7 @@
       "equity": 995.3248303581192
     },
     {
-      "time": "2026-12-09T14:25:56.301412+00:00",
+      "time": "2026-12-09T14:29:45.568318+00:00",
       "equity": 994.6939313372847
     }
   ],
@@ -1279,35 +1279,35 @@
     "market": "Kraken Futures Gold 24/7 Pyth Index",
     "stream": "Public Futures WebSocket ticker; updates throttled to approximately 1 second",
     "starting_cash_usd": 250.0,
-    "cash_usd": 250.0751,
-    "equity_usd": 250.0751,
-    "total_pnl_usd": 0.0751,
+    "cash_usd": 200.0751,
+    "equity_usd": 250.1187,
+    "total_pnl_usd": 0.1187,
     "realized_pnl_usd": 0.0751,
-    "unrealized_pnl_usd": 0.0,
+    "unrealized_pnl_usd": 50.0436,
     "closed_trades": 4,
-    "open_trades": 0,
+    "open_trades": 1,
     "wins": 1,
     "losses": 3,
     "win_rate_pct": 25.0,
-    "total_fees_usd": 0.08,
+    "total_fees_usd": 0.09,
     "funding_paid_usd": 0.0,
     "relative_funding_rate": 5.7803183333333e-05,
     "legacy_funding_refund_usd": 3.8762,
     "max_drawdown_pct": 1.5204,
-    "daily_trade_count": 4,
+    "daily_trade_count": 5,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3785.55,
-    "last_spread_pct": 0.02905786477526143,
-    "last_signal": "WAIT",
-    "last_action": "SELL_TREND_EXIT",
-    "samples": 320,
-    "decisions": 3813,
+    "last_price": 3795.66,
+    "last_spread_pct": 0.06481086293292962,
+    "last_signal": "WIDE_SPREAD",
+    "last_action": "BUY",
+    "samples": 277,
+    "decisions": 3861,
     "position": {
-      "quantity": 0.0,
-      "entry_price": null,
-      "entry_time": null
+      "quantity": 0.013187051418577435,
+      "entry_price": 3790.84,
+      "entry_time": "2026-12-09T14:30:47.978773+00:00"
     },
-    "updated_at": "2026-12-09T14:29:26.792691+00:00",
+    "updated_at": "2026-12-09T14:33:16.939887+00:00",
     "trades": [
       {
         "time": "2026-12-09T01:57:18.433771+00:00",
@@ -1384,6 +1384,15 @@
         "quantity": 0.01322927801320019,
         "fee_usd": 0.0099943755777444,
         "realized_pnl_usd": -0.03811648685574909
+      },
+      {
+        "time": "2026-12-09T14:30:47.978776+00:00",
+        "symbol": "PF_XAUUSD",
+        "side": "BUY",
+        "price": 3790.84,
+        "quantity": 0.013187051418577435,
+        "fee_usd": 0.009998000399920017,
+        "notional_usd": 49.99000199960008
       }
     ]
   }
