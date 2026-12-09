@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T06:23:16.378187+00:00",
+  "updated_at": "2026-12-09T06:31:34.298317+00:00",
   "cash_usd": 588.16,
-  "equity": 984.97,
+  "equity": 984.58,
   "realized_pnl": -11.84,
-  "unrealized_pnl": -3.19,
-  "total_pnl": -15.03,
+  "unrealized_pnl": -3.58,
+  "total_pnl": -15.42,
   "closed_trades": 43,
   "wins": 7,
   "losses": 36,
@@ -17,11 +17,13 @@
   "average_loss": -0.9332,
   "total_fees": 27.4879,
   "decision_counts": {
-    "BUY": 90,
-    "SELL": 466,
-    "WAIT": 364
+    "BUY": 93,
+    "SELL": 469,
+    "WAIT": 382
   },
-  "max_drawdown_pct": 3.21,
+  "strategy": "adaptive_long_short_paper",
+  "short_positions": 0,
+  "max_drawdown_pct": 3.25,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 5,
@@ -292,122 +294,242 @@
     "XBTUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "ETHUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "SOLUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "XRPUSD": {
       "quantity": 126.55052871545391,
       "entry_price": 0.78705,
-      "entry_quote_to_usd_rate": 1.0
+      "entry_quote_to_usd_rate": 1.0,
+      "side": "LONG",
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "ADAUSD": {
       "quantity": 780.5706352261974,
       "entry_price": 0.127601,
-      "entry_quote_to_usd_rate": 1.0
+      "entry_quote_to_usd_rate": 1.0,
+      "side": "LONG",
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "DOTUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "LINKUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "LTCUSD": {
       "quantity": 2.8819905562933448,
       "entry_price": 34.56,
-      "entry_quote_to_usd_rate": 1.0
+      "entry_quote_to_usd_rate": 1.0,
+      "side": "LONG",
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "BCHUSD": {
       "quantity": 0.5354348652053436,
       "entry_price": 186.02,
-      "entry_quote_to_usd_rate": 1.0
+      "entry_quote_to_usd_rate": 1.0,
+      "side": "LONG",
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "DOGEUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "AVAXUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "XLMUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "EURUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "GBPUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "AUDUSD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "EURGBP": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "USDCAD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "USDCHF": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "USDJPY": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "EURCAD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "EURCHF": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "EURJPY": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "EURAUD": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     },
     "AUDJPY": {
       "quantity": 0.0,
       "entry_price": null,
-      "entry_quote_to_usd_rate": null
+      "entry_quote_to_usd_rate": null,
+      "side": null,
+      "leverage": 1,
+      "margin_usd": 0.0,
+      "stop_price": null,
+      "take_profit_price": null
     }
   },
   "trades": [
@@ -1114,6 +1236,10 @@
     {
       "time": "2026-12-09T06:23:16.368014+00:00",
       "equity": 984.9713854445256
+    },
+    {
+      "time": "2026-12-09T06:31:34.291011+00:00",
+      "equity": 984.578800412289
     }
   ],
   "gold_scalper": {
@@ -1137,18 +1263,18 @@
     "max_drawdown_pct": 1.5052,
     "daily_trade_count": 3,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3758.315,
-    "last_spread_pct": 0.036452505976744654,
+    "last_price": 3754.295,
+    "last_spread_pct": 0.037024261545772846,
     "last_signal": "WIDE_SPREAD",
     "last_action": "SELL_TREND_EXIT",
-    "samples": 164,
-    "decisions": 2313,
+    "samples": 252,
+    "decisions": 2487,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-09T06:26:47.064720+00:00",
+    "updated_at": "2026-12-09T06:35:04.502151+00:00",
     "trades": [
       {
         "time": "2026-12-09T01:57:18.433771+00:00",
