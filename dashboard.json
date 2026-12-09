@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-09T14:17:19.933952+00:00",
+  "updated_at": "2026-12-09T14:22:07.614913+00:00",
   "cash_usd": 566.82,
-  "equity": 995.32,
+  "equity": 994.91,
   "realized_pnl": -8.5,
-  "unrealized_pnl": 3.83,
-  "total_pnl": -4.68,
+  "unrealized_pnl": 3.42,
+  "total_pnl": -5.09,
   "closed_trades": 44,
   "wins": 8,
   "losses": 36,
@@ -18,8 +18,8 @@
   "total_fees": 27.9278,
   "decision_counts": {
     "BUY": 95,
-    "SELL": 472,
-    "WAIT": 497
+    "SELL": 473,
+    "WAIT": 520
   },
   "strategy": "adaptive_long_short_paper",
   "short_positions": 1,
@@ -1267,6 +1267,10 @@
     {
       "time": "2026-12-09T14:17:19.918507+00:00",
       "equity": 995.3248303581192
+    },
+    {
+      "time": "2026-12-09T14:22:07.598923+00:00",
+      "equity": 994.9111924304833
     }
   ],
   "gold_scalper": {
@@ -1292,18 +1296,18 @@
     "max_drawdown_pct": 1.5204,
     "daily_trade_count": 4,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3786.365,
-    "last_spread_pct": 0.023505393695533124,
-    "last_signal": "SELL",
+    "last_price": 3786.0950000000003,
+    "last_spread_pct": 0.039354532836609654,
+    "last_signal": "WIDE_SPREAD",
     "last_action": "SELL_TREND_EXIT",
-    "samples": 230,
-    "decisions": 3584,
+    "samples": 458,
+    "decisions": 3812,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2026-12-09T14:20:50.282570+00:00",
+    "updated_at": "2026-12-09T14:25:38.148003+00:00",
     "trades": [
       {
         "time": "2026-12-09T01:57:18.433771+00:00",
