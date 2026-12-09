@@ -1,116 +1,179 @@
-
 <!DOCTYPE html>
 <html lang="cs">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kraken Trading Bot</title>
+<meta name="theme-color" content="#0b1020">
+<title>Kraken Trading Bot — Dashboard</title>
 <style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151d32;--line:#293550;--muted:#94a3b8;--text:#eef2ff;--green:#34d399;--red:#fb7185;--blue:#93c5fd}
 *{box-sizing:border-box}
-body{margin:0;background:#0b1020;color:#eef2ff;font-family:Arial,sans-serif;padding:24px}
-main{max-width:1100px;margin:auto}
-h1{font-size:28px;margin-bottom:6px}
-.sub{color:#94a3b8;margin-bottom:26px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
-.card{background:#151d32;border:1px solid #293550;border-radius:14px;padding:20px}
-.label{color:#94a3b8;font-size:13px}
-.value{font-size:25px;font-weight:bold;margin-top:12px;overflow-wrap:anywhere}
-.green{color:#34d399}.red{color:#fb7185}
-section{margin-top:22px}
-h2{font-size:18px}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:12px 8px;border-bottom:1px solid #293550;font-size:14px}
-th{color:#94a3b8}
-.panel{overflow-x:auto;background:#151d32;border:1px solid #293550;border-radius:14px;padding:16px}
-canvas{width:100%;height:230px}
-footer{color:#64748b;font-size:12px;margin-top:24px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;padding:22px}
+main{max-width:1450px;margin:auto}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:18px;margin:0 0 14px}
+h3{font-size:15px;margin:0 0 12px;color:#cbd5e1}
+.sub,.muted{color:var(--muted);font-size:13px}
+.pill{display:inline-flex;align-items:center;border:1px solid #166534;background:#052e24;color:#86efac;padding:7px 11px;border-radius:999px;font-size:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.card{padding:16px;min-width:0}
+.label{color:var(--muted);font-size:12px}
+.value{font-size:24px;font-weight:750;margin-top:9px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.smallvalue{font-size:18px}
+.green{color:var(--green)}.red{color:var(--red)}.blue{color:var(--blue)}
+section{margin-top:24px}
+.panel{padding:15px;overflow:hidden}
+.table-wrap{overflow:auto;max-width:100%}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{text-align:right;padding:10px 9px;border-bottom:1px solid var(--line);font-size:12px;font-variant-numeric:tabular-nums}
+th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--panel)}
+td:first-child,th:first-child{text-align:left}
+tbody tr:hover{background:#1b2740}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+canvas{display:block;width:100%;height:230px}
+.statline{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.statline:last-child{border-bottom:0}
+.gold-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.empty{color:var(--muted);padding:16px;text-align:center}
+footer{color:#64748b;font-size:12px;margin:24px 0 8px;line-height:1.6}
+@media(max-width:600px){body{padding:14px}.value{font-size:21px}.card{padding:13px}th,td{padding:9px 7px}}
 </style>
 </head>
 <body>
 <main>
-<h1>Kraken Trading Bot</h1>
-<div class="sub">Paper trading · Automatické statistiky · Aktualizace z GitHub Actions</div>
-
-<div class="grid">
-<div class="card"><div class="label">Hodnota účtu</div><div class="value" id="equity">Načítám…</div></div>
-<div class="card"><div class="label">Hotovost</div><div class="value" id="cash">—</div></div>
-<div class="card"><div class="label">Celkový P/L</div><div class="value" id="pnl">—</div></div>
-<div class="card"><div class="label">Úspěšnost obchodů</div><div class="value" id="winrate">—</div></div>
-<div class="card"><div class="label">Uzavřené obchody</div><div class="value" id="trades">—</div></div>
-<div class="card"><div class="label">Max. propad</div><div class="value" id="drawdown">—</div></div>
-</div>
+<header>
+ <div><h1>Kraken Trading Bot</h1><div class="sub">Paper trading · 24 trhů · LONG / SHORT · Gold Scalper</div></div>
+ <div class="pill">PAPER ONLY — ŽÁDNÉ REÁLNÉ PŘÍKAZY</div>
+</header>
 
 <section>
-<h2>Vývoj hodnoty účtu</h2>
-<div class="panel"><canvas id="chart" width="1000" height="230"></canvas></div>
+ <div class="grid">
+  <div class="card"><div class="label">Hodnota účtu</div><div class="value" id="equity">—</div></div>
+  <div class="card"><div class="label">Hotovost</div><div class="value" id="cash">—</div></div>
+  <div class="card"><div class="label">Celkový P/L</div><div class="value" id="pnl">—</div><div class="muted" id="pnlparts"></div></div>
+  <div class="card"><div class="label">Úspěšnost</div><div class="value" id="winrate">—</div></div>
+  <div class="card"><div class="label">Uzavřené obchody</div><div class="value" id="trades">—</div></div>
+  <div class="card"><div class="label">Profit factor</div><div class="value" id="pf">—</div></div>
+  <div class="card"><div class="label">Max. propad</div><div class="value" id="drawdown">—</div></div>
+  <div class="card"><div class="label">Poplatky celkem</div><div class="value" id="fees">—</div></div>
+ </div>
+</section>
+
+<section class="two">
+ <div><h2>Vývoj hodnoty hlavního účtu</h2><div class="panel"><canvas id="chart" width="1200" height="230"></canvas><div class="muted" id="chartnote"></div></div></div>
+ <div><h2>Signály hlavního bota</h2><div class="panel" id="signals"></div></div>
 </section>
 
 <section>
-<h2>Portfolio</h2>
-<div class="panel"><table>
-<thead><tr><th>Měna</th><th>Množství</th><th>Vstupní cena</th></tr></thead>
-<tbody id="positions"><tr><td colspan="3">Načítám…</td></tr></tbody>
-</table></div>
+ <h2>Otevřené pozice</h2>
+ <div class="panel table-wrap"><table><thead><tr><th>Trh</th><th>Směr</th><th>Množství</th><th>Vstup</th><th>Aktuální cena</th><th>Páka</th><th>Hodnota / marže</th><th>Nerealizovaný P/L</th><th>SL</th><th>TP</th></tr></thead><tbody id="positions"></tbody></table></div>
 </section>
 
 <section>
-<h2>Poslední obchody</h2>
-<div class="panel"><table>
-<thead><tr><th>Čas</th><th>Pár</th><th>Směr</th><th>Cena</th><th>Poplatek</th></tr></thead>
-<tbody id="history"><tr><td colspan="5">Načítám…</td></tr></tbody>
-</table></div>
+ <h2>Výkonnost všech 24 trhů</h2>
+ <div class="panel table-wrap"><table><thead><tr><th>Trh</th><th>Uzavřené obchody</th><th>Výhry</th><th>Prohry</th><th>Úspěšnost</th><th>Realizovaný P/L</th><th>Průměr / obchod</th><th>Profit factor</th></tr></thead><tbody id="markets"></tbody></table></div>
 </section>
 
-<footer id="updated">Čekám na data…</footer>
+<section>
+ <h2>Historie hlavního bota</h2>
+ <div class="panel table-wrap"><table><thead><tr><th>Čas</th><th>Trh</th><th>Akce</th><th>Cena</th><th>Množství</th><th>Poplatek</th><th>Realizovaný P/L</th><th>Důvod / skóre</th></tr></thead><tbody id="history"></tbody></table></div>
+ <div class="muted" id="history-note"></div>
+</section>
+
+<section>
+ <div class="gold-head"><h2>Gold Scalper — XAUUSD</h2><span class="pill">PAPER ONLY</span></div>
+ <div class="grid">
+  <div class="card"><div class="label">Hodnota účtu</div><div class="value" id="gold-equity">—</div></div>
+  <div class="card"><div class="label">Celkový P/L</div><div class="value" id="gold-pnl">—</div></div>
+  <div class="card"><div class="label">Realizovaný P/L</div><div class="value" id="gold-realized">—</div></div>
+  <div class="card"><div class="label">Úspěšnost</div><div class="value" id="gold-winrate">—</div></div>
+  <div class="card"><div class="label">Uzavřené obchody</div><div class="value" id="gold-trades-count">—</div></div>
+  <div class="card"><div class="label">Max. propad</div><div class="value" id="gold-dd">—</div></div>
+  <div class="card"><div class="label">Poslední cena</div><div class="value" id="gold-price">—</div></div>
+  <div class="card"><div class="label">Rozhodnutí / vzorky</div><div class="value smallvalue" id="gold-decisions">—</div></div>
+ </div>
+ <div class="two" style="margin-top:14px">
+  <div class="panel"><h3>Stav a náklady</h3><div id="gold-status"></div></div>
+  <div class="panel"><h3>Poslední obchody se zlatem</h3><div class="table-wrap"><table><thead><tr><th>Čas</th><th>Směr</th><th>Cena</th><th>Poplatek</th><th>Realizovaný P/L</th><th>Důvod</th></tr></thead><tbody id="gold-history"></tbody></table></div></div>
+ </div>
+</section>
+
+<footer>
+ <div id="updated">Čekám na data…</div>
+ <div>Data se obnovují automaticky každých 60 sekund. Všechny výsledky jsou simulované a nezahrnují skutečné peníze.</div>
+</footer>
 </main>
-
 <script>
-const money = n => "$" + Number(n || 0).toFixed(2);
-const safe = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const money=n=>(Number(n)||0).toLocaleString("cs-CZ",{style:"currency",currency:"USD",maximumFractionDigits:2});
+const number=(n,d=4)=>Number(n||0).toLocaleString("cs-CZ",{maximumFractionDigits:d});
+const pct=n=>number(n,2)+" %";
+const safe=s=>String(s??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const signed=(n)=>{const v=Number(n)||0;return (v>0?"+":"")+money(v)};
+const cls=n=>(Number(n)||0)>=0?"green":"red";
+const time=s=>s?new Date(s).toLocaleString("cs-CZ"):"—";
+function setMoney(id,n){$(id).textContent=money(n)}
+function renderChart(points){
+ const canvas=$("chart"),ctx=canvas.getContext("2d");
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ if(!points||points.length<2){$("chartnote").textContent="Zatím není dost historických bodů.";return}
+ const vals=points.map(p=>Number(p.equity)||0),min=Math.min(...vals),max=Math.max(...vals),range=max-min||1;
+ ctx.strokeStyle="#34d399";ctx.lineWidth=3;ctx.beginPath();
+ vals.forEach((v,i)=>{const x=24+i*(canvas.width-48)/(vals.length-1),y=canvas.height-24-(v-min)/range*(canvas.height-48);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});
+ ctx.stroke();
+ $("chartnote").textContent="Min. "+money(min)+" · Max. "+money(max)+" · "+points.length+" bodů";
+}
+function render(d){
+ setMoney("equity",d.equity);setMoney("cash",d.cash_usd);
+ $("pnl").textContent=signed(d.total_pnl);$("pnl").className="value "+cls(d.total_pnl);
+ $("pnlparts").textContent="Realizovaný "+signed(d.realized_pnl)+" · Otevřené "+signed(d.unrealized_pnl);
+ $("winrate").textContent=pct(d.win_rate_pct);$("trades").textContent=number(d.closed_trades,0);
+ $("pf").textContent=d.profit_factor==null?"—":number(d.profit_factor,2);
+ $("drawdown").textContent=pct(d.max_drawdown_pct);setMoney("fees",d.total_fees);
+ const counts=d.decision_counts||{};
+ $("signals").innerHTML=["BUY","SELL","WAIT"].map(k=>'<div class="statline"><span>'+k+'</span><strong>'+number(counts[k],0)+'</strong></div>').join("")+
+ '<div class="statline"><span>Strategie</span><strong>'+safe(d.strategy)+'</strong></div>'+
+ '<div class="statline"><span>Otevřené shorty</span><strong>'+number(d.short_positions,0)+'</strong></div>'+
+ '<div class="statline"><span>Expectancy / obchod</span><strong class="'+cls(d.expectancy_per_trade)+'">'+signed(d.expectancy_per_trade)+'</strong></div>';
+ renderChart(d.equity_history||[]);
 
+ const positions=Object.entries(d.positions||{}).filter(([pair,p])=>Number(p.quantity)>0);
+ $("positions").innerHTML=positions.map(([pair,p])=>'<tr><td>'+safe(pair)+'</td><td>'+safe(p.side)+'</td><td>'+number(p.quantity,8)+'</td><td>'+money(p.entry_price)+'</td><td>'+ (p.current_price==null?"—":money(p.current_price))+'</td><td>'+number(p.leverage,0)+'×</td><td>'+money(p.market_value_usd??p.margin_usd)+'</td><td class="'+cls(p.unrealized_pnl_usd)+'">'+signed(p.unrealized_pnl_usd)+'</td><td>'+ (p.stop_price?number(p.stop_price,6):"—")+'</td><td>'+ (p.take_profit_price?number(p.take_profit_price,6):"—")+'</td></tr>').join("")||'<tr><td colspan="10" class="empty">Žádné otevřené pozice</td></tr>';
+
+ const markets=Object.entries(d.pair_stats||{}).sort((a,b)=>(Number(b[1].realized_pnl)||0)-(Number(a[1].realized_pnl)||0));
+ $("markets").innerHTML=markets.map(([pair,s])=>'<tr><td>'+safe(pair)+'</td><td>'+number(s.closed_trades,0)+'</td><td>'+number(s.wins,0)+'</td><td>'+number(s.losses,0)+'</td><td>'+pct(s.win_rate)+'</td><td class="'+cls(s.realized_pnl)+'">'+signed(s.realized_pnl)+'</td><td>'+signed(s.average_pnl)+'</td><td>'+(s.profit_factor==null?"—":number(s.profit_factor,2))+'</td></tr>').join("")||'<tr><td colspan="8" class="empty">Statistiky trhů nejsou k dispozici</td></tr>';
+
+ const trades=(d.trades||[]).slice().reverse();
+ $("history").innerHTML=trades.map(t=>'<tr><td>'+safe(time(t.time))+'</td><td>'+safe(t.pair)+'</td><td>'+safe(t.side)+'</td><td>'+money(t.price)+'</td><td>'+number(t.quantity,8)+'</td><td>'+money(t.fee_usd)+'</td><td class="'+cls(t.realized_pnl_usd)+'">'+(t.realized_pnl_usd==null?"—":signed(t.realized_pnl_usd))+'</td><td>'+safe(t.exit_reason||t.reason||(t.strength_score!=null?"score "+t.strength_score:"—"))+'</td></tr>').join("")||'<tr><td colspan="8" class="empty">Zatím žádné obchody</td></tr>';
+ $("history-note").textContent="Zobrazeno "+trades.length+" posledních událostí z exportované historie.";
+
+ const g=d.gold_scalper||{};
+ setMoney("gold-equity",g.equity_usd);$("gold-pnl").textContent=signed(g.total_pnl_usd);$("gold-pnl").className="value "+cls(g.total_pnl_usd);
+ $("gold-realized").textContent=signed(g.realized_pnl_usd);$("gold-realized").className="value "+cls(g.realized_pnl_usd);
+ $("gold-winrate").textContent=pct(g.win_rate_pct);$("gold-trades-count").textContent=number(g.closed_trades,0);
+ $("gold-dd").textContent=pct(g.max_drawdown_pct);$("gold-price").textContent=g.last_price==null?"—":money(g.last_price);
+ $("gold-decisions").textContent=number(g.decisions,0)+" / "+number(g.samples,0);
+ $("gold-status").innerHTML=[
+ ["Signál / akce",safe(g.last_signal)+" / "+safe(g.last_action)],
+ ["Otevřená pozice",number(g.position?.quantity,8)],
+ ["Nerealizovaný P/L",'<span class="'+cls(g.unrealized_pnl_usd)+'">'+signed(g.unrealized_pnl_usd)+'</span>'],
+ ["Poplatky",money(g.total_fees_usd)],["Funding",money(g.funding_paid_usd)],
+ ["Rozpětí",g.last_spread_pct==null?"—":pct(g.last_spread_pct)],
+ ["Denní počet obchodů",number(g.daily_trade_count,0)],
+ ["Aktualizace",safe(time(g.updated_at))]
+ ].map(([k,v])=>'<div class="statline"><span>'+k+'</span><strong>'+v+'</strong></div>').join("");
+ const gt=(g.trades||[]).slice().reverse();
+ $("gold-history").innerHTML=gt.map(t=>'<tr><td>'+safe(time(t.time))+'</td><td>'+safe(t.side)+'</td><td>'+money(t.price)+'</td><td>'+money(t.fee_usd)+'</td><td class="'+cls(t.realized_pnl_usd)+'">'+(t.realized_pnl_usd==null?"—":signed(t.realized_pnl_usd))+'</td><td>'+safe(t.reason)+'</td></tr>').join("")||'<tr><td colspan="6" class="empty">Zatím žádné obchody</td></tr>';
+ $("updated").textContent="Hlavní data: "+time(d.updated_at)+" · Gold: "+time(g.updated_at);
+}
 async function load(){
  try{
-  const r=await fetch("./dashboard.json?t="+Date.now());
-  if(!r.ok) throw new Error("Data zatím nejsou dostupná");
-  const d=await r.json();
-
-  document.getElementById("equity").textContent=money(d.equity);
-  document.getElementById("cash").textContent=money(d.cash_usd);
-  const pnl=document.getElementById("pnl");
-  pnl.textContent=money(d.total_pnl);
-  pnl.className="value "+(d.total_pnl>=0?"green":"red");
-  document.getElementById("winrate").textContent=Number(d.win_rate_pct||0).toFixed(1)+" %";
-  document.getElementById("trades").textContent=d.closed_trades ?? 0;
-  document.getElementById("drawdown").textContent=Number(d.max_drawdown_pct||0).toFixed(2)+" %";
-
-  document.getElementById("positions").innerHTML=Object.entries(d.positions||{}).map(([pair,p])=>
-   `<tr><td>${safe(pair)}</td><td>${Number(p.quantity||0).toFixed(8)}</td><td>${p.entry_price?money(p.entry_price):"—"}</td></tr>`
-  ).join("") || '<tr><td colspan="3">Žádné pozice</td></tr>';
-
-  document.getElementById("history").innerHTML=(d.trades||[]).slice(-10).reverse().map(t=>
-   `<tr><td>${safe(t.time||"")}</td><td>${safe(t.pair)}</td><td>${safe(t.side)}</td><td>${money(t.price)}</td><td>${money(t.fee_usd)}</td></tr>`
-  ).join("") || '<tr><td colspan="5">Zatím žádné obchody</td></tr>';
-
-  const points=d.equity_history||[];
-  const c=document.getElementById("chart"),ctx=c.getContext("2d");
-  ctx.clearRect(0,0,c.width,c.height);
-  if(points.length>1){
-   const vals=points.map(p=>Number(p.equity||0));
-   const min=Math.min(...vals),max=Math.max(...vals),range=max-min||1;
-   ctx.strokeStyle="#34d399";ctx.lineWidth=3;ctx.beginPath();
-   vals.forEach((v,i)=>{
-    const x=20+i*(c.width-40)/(vals.length-1);
-    const y=c.height-20-(v-min)/range*(c.height-40);
-    i?ctx.lineTo(x,y):ctx.moveTo(x,y);
-   });
-   ctx.stroke();
-  }else{
-   ctx.fillStyle="#94a3b8";ctx.font="16px Arial";ctx.fillText("Čekáme na další záznamy hodnoty účtu",20,110);
-  }
-  document.getElementById("updated").textContent="Poslední aktualizace: "+new Date(d.updated_at||Date.now()).toLocaleString("cs-CZ");
- }catch(e){
-  document.getElementById("updated").textContent="Data zatím nejsou dostupná. Stránka se zkusí obnovit.";
- }
+  const response=await fetch("./dashboard.json?t="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  render(await response.json());
+ }catch(error){$("updated").textContent="Data se nepodařilo načíst: "+error.message}
 }
 load();setInterval(load,60000);
 </script>
