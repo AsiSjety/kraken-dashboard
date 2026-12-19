@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-19T01:01:57.680516+00:00",
-  "cash_usd": 372.32,
-  "equity": 988.84,
-  "realized_pnl": -17.24,
-  "unrealized_pnl": 6.09,
-  "total_pnl": -11.16,
-  "closed_trades": 103,
-  "wins": 34,
+  "updated_at": "2026-12-19T01:55:33.942727+00:00",
+  "cash_usd": 128.55,
+  "equity": 988.44,
+  "realized_pnl": -8.22,
+  "unrealized_pnl": -3.35,
+  "total_pnl": -11.56,
+  "closed_trades": 104,
+  "wins": 35,
   "losses": 69,
-  "win_rate_pct": 33.01,
-  "gross_profit": 126.0511,
+  "win_rate_pct": 33.65,
+  "gross_profit": 135.0778,
   "gross_loss": 143.2936,
-  "profit_factor": 0.8797,
-  "expectancy_per_trade": -0.1674,
-  "average_win": 3.7074,
+  "profit_factor": 0.9427,
+  "expectancy_per_trade": -0.079,
+  "average_win": 3.8594,
   "average_loss": -2.0767,
-  "total_fees": 95.9101,
+  "total_fees": 98.9127,
   "decision_counts": {
-    "BUY": 224,
+    "BUY": 223,
     "SELL": 224,
-    "WAIT": 4552
+    "WAIT": 4553
   },
   "strategy": "adaptive_long_short_paper",
   "short_positions": 1,
@@ -70,15 +70,15 @@
       "profit_factor": 1.7055042982904625
     },
     "ADAUSD": {
-      "closed_trades": 7,
-      "wins": 1,
+      "closed_trades": 8,
+      "wins": 2,
       "losses": 6,
-      "win_rate": 14.285714285714285,
-      "realized_pnl": -11.987924669270477,
-      "average_pnl": -1.7125606670386395,
-      "gross_profit": 3.5763342348508047,
+      "win_rate": 25.0,
+      "realized_pnl": -2.961217394842854,
+      "average_pnl": -0.37015217435535674,
+      "gross_profit": 12.603041509278427,
       "gross_loss": 15.564258904121282,
-      "profit_factor": 0.2297786394380668
+      "profit_factor": 0.8097424738894089
     },
     "DOTUSD": {
       "closed_trades": 3,
@@ -291,29 +291,43 @@
     }
   },
   "positions": {
-    "ADAUSD": {
-      "quantity": 1895.467125782213,
+    "SOLUSD": {
+      "quantity": 4.166262943907854,
       "side": "LONG",
-      "entry_price": 0.128685,
-      "current_price": 0.132756,
+      "entry_price": 59.55,
+      "current_price": 59.55,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 250.6281,
-      "unrealized_pnl_usd": 5.7342,
+      "market_value_usd": 247.1086,
+      "unrealized_pnl_usd": -1.9848,
       "leverage": 1,
-      "margin_usd": 243.9182,
-      "stop_price": 0.12585393,
-      "take_profit_price": 0.13280292
+      "margin_usd": 248.101,
+      "stop_price": 58.2399,
+      "take_profit_price": 61.4556
+    },
+    "XLMUSD": {
+      "quantity": 2046.4894321273925,
+      "side": "LONG",
+      "entry_price": 0.12099,
+      "current_price": 0.12099,
+      "entry_quote_to_usd_rate": 1.0,
+      "current_quote_to_usd_rate": 1.0,
+      "market_value_usd": 246.6143,
+      "unrealized_pnl_usd": -1.9808,
+      "leverage": 1,
+      "margin_usd": 247.6048,
+      "stop_price": 0.11832822,
+      "take_profit_price": 0.12486168
     },
     "AUDUSD": {
       "quantity": 375.9239190726031,
       "side": "LONG",
       "entry_price": 0.64713,
-      "current_price": 0.64579,
+      "current_price": 0.64673,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 242.7436,
-      "unrealized_pnl_usd": -0.5523,
+      "market_value_usd": 243.097,
+      "unrealized_pnl_usd": -0.199,
       "leverage": 1,
       "margin_usd": 243.2716,
       "stop_price": 0.63289314,
@@ -323,11 +337,11 @@
       "quantity": 228.29454659277616,
       "side": "SHORT",
       "entry_price": 0.8367,
-      "current_price": 0.83502,
+      "current_price": 0.83533,
       "entry_quote_to_usd_rate": 1.27975,
-      "current_quote_to_usd_rate": 1.27732,
-      "market_value_usd": 123.1304,
-      "unrealized_pnl_usd": 0.9053,
+      "current_quote_to_usd_rate": 1.2773,
+      "market_value_usd": 123.0438,
+      "unrealized_pnl_usd": 0.8187,
       "leverage": 2,
       "margin_usd": 122.2251,
       "stop_price": 0.8551074,
@@ -335,34 +349,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-07T15:49:48.143519+00:00",
-      "pair": "ETHUSD",
-      "side": "BUY",
-      "price": 1473.59,
-      "quantity": 0.06759111667797557,
-      "fee_usd": 0.39840637450199207,
-      "total_usd": 100.0
-    },
-    {
-      "time": "2026-12-07T15:49:48.143552+00:00",
-      "pair": "SOLUSD",
-      "side": "BUY",
-      "price": 61.64,
-      "quantity": 1.615859727863368,
-      "fee_usd": 0.398406374501992,
-      "total_usd": 99.99999999999999
-    },
-    {
-      "time": "2026-12-07T16:51:31.514696+00:00",
-      "pair": "XBTUSD",
-      "side": "SELL",
-      "price": 47420.5,
-      "quantity": 0.0020922506800860837,
-      "fee_usd": 0.39686229350008856,
-      "proceeds_usd": 98.81871108152204,
-      "realized_pnl_usd": -1.1812889184779607
-    },
     {
       "time": "2026-12-07T16:51:31.514757+00:00",
       "pair": "ETHUSD",
@@ -2648,6 +2634,46 @@
       "leverage": 1,
       "fee_usd": 1.015118438406471,
       "realized_pnl_usd": 8.03029042929208
+    },
+    {
+      "time": "2026-12-19T01:55:33.867845+00:00",
+      "pair": "SOLUSD",
+      "side": "OPEN_LONG",
+      "price": 59.55,
+      "quantity": 4.166262943907854,
+      "notional_usd": 248.10095830971267,
+      "margin_usd": 248.10095830971267,
+      "leverage": 1,
+      "strength_score": 100.0,
+      "fee_usd": 0.9924038332388507,
+      "stop_price": 58.2399,
+      "take_profit_price": 61.4556
+    },
+    {
+      "time": "2026-12-19T01:55:33.867895+00:00",
+      "pair": "ADAUSD",
+      "side": "CLOSE_LONG",
+      "price": 0.1345,
+      "exit_reason": "TAKE_PROFIT",
+      "quantity": 1895.467125782213,
+      "notional_usd": 254.9403284177077,
+      "leverage": 1,
+      "fee_usd": 1.0197613136708308,
+      "realized_pnl_usd": 9.026707274427622
+    },
+    {
+      "time": "2026-12-19T01:55:33.868032+00:00",
+      "pair": "XLMUSD",
+      "side": "OPEN_LONG",
+      "price": 0.12099,
+      "quantity": 2046.4894321273925,
+      "notional_usd": 247.60475639309323,
+      "margin_usd": 247.60475639309323,
+      "leverage": 1,
+      "strength_score": 100.0,
+      "fee_usd": 0.9904190255723729,
+      "stop_price": 0.11832822,
+      "take_profit_price": 0.12486168
     }
   ],
   "equity_history": [
@@ -3718,6 +3744,10 @@
     {
       "time": "2026-12-19T01:01:57.604738+00:00",
       "equity": 988.844620444741
+    },
+    {
+      "time": "2026-12-19T01:55:33.869304+00:00",
+      "equity": 988.4381875212282
     }
   ],
   "gold_scalper": {
@@ -3727,10 +3757,10 @@
     "stream": "Public Futures WebSocket ticker; updates throttled to approximately 1 second",
     "starting_cash_usd": 250.0,
     "cash_usd": 199.0333,
-    "equity_usd": 248.9657,
-    "total_pnl_usd": -1.0343,
+    "equity_usd": 249.0013,
+    "total_pnl_usd": -0.9987,
     "realized_pnl_usd": -0.9613,
-    "unrealized_pnl_usd": 49.9324,
+    "unrealized_pnl_usd": 49.968,
     "closed_trades": 39,
     "open_trades": 1,
     "position_side": "LONG",
@@ -3744,18 +3774,18 @@
     "max_drawdown_pct": 1.5204,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3657.68,
-    "last_spread_pct": 0.024058966339321898,
-    "last_signal": "WAIT",
+    "last_price": 3660.29,
+    "last_spread_pct": 0.0426195738589004,
+    "last_signal": "WIDE_SPREAD",
     "last_action": "BUY",
-    "samples": 151,
-    "decisions": 41851,
+    "samples": 144,
+    "decisions": 41995,
     "position": {
       "quantity": 0.013654105654640477,
       "entry_price": 3661.17,
       "entry_time": "2026-12-18T21:56:00.419941+00:00"
     },
-    "updated_at": "2026-12-19T01:05:28.313401+00:00",
+    "updated_at": "2026-12-19T01:59:06.247408+00:00",
     "trades": [
       {
         "time": "2026-12-17T17:56:10.891669+00:00",
