@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22T20:30:24.001578+00:00",
-  "cash_usd": 471.47,
-  "equity": 951.61,
+  "updated_at": "2026-12-22T21:14:33.552567+00:00",
+  "cash_usd": 232.77,
+  "equity": 954.68,
   "realized_pnl": -48.86,
-  "unrealized_pnl": 0.47,
-  "total_pnl": -48.39,
+  "unrealized_pnl": 3.54,
+  "total_pnl": -45.32,
   "closed_trades": 130,
   "wins": 43,
   "losses": 87,
@@ -15,14 +15,14 @@
   "expectancy_per_trade": -0.3759,
   "average_win": 3.6993,
   "average_loss": -2.3901,
-  "total_fees": 131.2956,
+  "total_fees": 131.3195,
   "decision_counts": {
     "BUY": 253,
-    "SELL": 216,
-    "WAIT": 4531
+    "SELL": 217,
+    "WAIT": 4530
   },
   "strategy": "adaptive_long_short_paper",
-  "short_positions": 0,
+  "short_positions": 1,
   "max_drawdown_pct": 6.49,
   "pair_stats": {
     "XBTUSD": {
@@ -295,25 +295,39 @@
       "quantity": 5.700525933885343,
       "side": "LONG",
       "entry_price": 42.17,
-      "current_price": 42.6,
+      "current_price": 43.15,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 241.871,
-      "unrealized_pnl_usd": 0.5183,
+      "market_value_usd": 244.9938,
+      "unrealized_pnl_usd": 3.641,
       "leverage": 1,
       "margin_usd": 240.3912,
       "stop_price": 41.24226,
       "take_profit_price": 43.51944
     },
+    "EURUSD": {
+      "quantity": 223.10990834694488,
+      "side": "SHORT",
+      "entry_price": 1.06979,
+      "current_price": 1.06979,
+      "entry_quote_to_usd_rate": 1.0,
+      "current_quote_to_usd_rate": 1.0,
+      "market_value_usd": 238.633,
+      "unrealized_pnl_usd": -0.0477,
+      "leverage": 1,
+      "margin_usd": 238.6807,
+      "stop_price": 1.09332538,
+      "take_profit_price": 1.03555672
+    },
     "GBPUSD": {
       "quantity": 186.25077802758557,
       "side": "LONG",
       "entry_price": 1.27939,
-      "current_price": 1.27938,
+      "current_price": 1.27935,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 238.2617,
-      "unrealized_pnl_usd": -0.0495,
+      "market_value_usd": 238.2561,
+      "unrealized_pnl_usd": -0.0551,
       "leverage": 1,
       "margin_usd": 238.2874,
       "stop_price": 1.25124342,
@@ -321,15 +335,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-08T13:52:30.860922+00:00",
-      "pair": "GBPUSD",
-      "side": "BUY",
-      "price": 1.29927,
-      "quantity": 76.95860059872084,
-      "fee_usd": 0.009999000099990002,
-      "total_usd": 100.00000000000001
-    },
     {
       "time": "2026-12-08T13:52:30.860974+00:00",
       "pair": "EURCHF",
@@ -2819,6 +2824,20 @@
       "leverage": 1,
       "fee_usd": 0.024135359163146117,
       "realized_pnl_usd": 0.6727719990668959
+    },
+    {
+      "time": "2026-12-22T21:14:33.476451+00:00",
+      "pair": "EURUSD",
+      "side": "OPEN_SHORT",
+      "price": 1.06979,
+      "quantity": 223.10990834694488,
+      "notional_usd": 238.68074885047815,
+      "margin_usd": 238.68074885047815,
+      "leverage": 1,
+      "strength_score": 21.25,
+      "fee_usd": 0.023868074885047816,
+      "stop_price": 1.09332538,
+      "take_profit_price": 1.03555672
     }
   ],
   "equity_history": [
@@ -4373,6 +4392,10 @@
     {
       "time": "2026-12-22T20:30:23.948212+00:00",
       "equity": 951.6058342599188
+    },
+    {
+      "time": "2026-12-22T21:14:33.477656+00:00",
+      "equity": 954.6752592521426
     }
   ],
   "gold_scalper": {
@@ -4381,58 +4404,37 @@
     "market": "Kraken Futures Gold 24/7 Pyth Index",
     "stream": "Public Futures WebSocket ticker; updates throttled to approximately 1 second",
     "starting_cash_usd": 250.0,
-    "cash_usd": 198.9358,
-    "equity_usd": 248.9184,
-    "total_pnl_usd": -1.0816,
-    "realized_pnl_usd": -1.0419,
-    "unrealized_pnl_usd": 49.9826,
-    "closed_trades": 58,
+    "cash_usd": 198.9744,
+    "equity_usd": 248.9546,
+    "total_pnl_usd": -1.0454,
+    "realized_pnl_usd": -1.0005,
+    "unrealized_pnl_usd": 49.9801,
+    "closed_trades": 59,
     "open_trades": 1,
     "position_side": "LONG",
-    "wins": 19,
+    "wins": 20,
     "losses": 39,
-    "win_rate_pct": 32.76,
-    "total_fees_usd": 1.1694,
-    "funding_paid_usd": 0.0223,
-    "relative_funding_rate": 5.6264758333333e-05,
+    "win_rate_pct": 33.9,
+    "total_fees_usd": 1.1894,
+    "funding_paid_usd": 0.0251,
+    "relative_funding_rate": 5.3464829166667e-05,
     "legacy_funding_refund_usd": 3.8762,
     "max_drawdown_pct": 1.5204,
-    "daily_trade_count": 11,
+    "daily_trade_count": 12,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3596.9049999999997,
-    "last_spread_pct": 0.028635729884447885,
+    "last_price": 3602.8500000000004,
+    "last_spread_pct": 0.0005551160886515344,
     "last_signal": "WAIT",
     "last_action": "BUY",
-    "samples": 218,
-    "decisions": 61885,
+    "samples": 238,
+    "decisions": 62123,
     "position": {
-      "quantity": 0.01389877499488425,
-      "entry_price": 3596.72,
-      "entry_time": "2026-12-22T20:32:02.217849+00:00"
+      "quantity": 0.013875165702501384,
+      "entry_price": 3602.84,
+      "entry_time": "2026-12-22T21:16:34.474998+00:00"
     },
-    "updated_at": "2026-12-22T20:33:54.219577+00:00",
+    "updated_at": "2026-12-22T21:18:03.301353+00:00",
     "trades": [
-      {
-        "time": "2026-12-22T01:33:36.218334+00:00",
-        "symbol": "PF_XAUUSD",
-        "side": "SELL",
-        "position_side": "LONG",
-        "reason": "TREND_EXIT",
-        "price": 3608.95,
-        "quantity": 0.013845229779733752,
-        "fee_usd": 0.009993348402714024,
-        "realized_pnl_usd": -0.04325133483259691
-      },
-      {
-        "time": "2026-12-22T02:30:23.447784+00:00",
-        "symbol": "PF_XAUUSD",
-        "side": "SELL_SHORT",
-        "position_side": "SHORT",
-        "price": 3615.32,
-        "quantity": 0.013827268955334543,
-        "fee_usd": 0.009998000399920017,
-        "notional_usd": 49.99000199960008
-      },
       {
         "time": "2026-12-22T03:24:29.166498+00:00",
         "symbol": "PF_XAUUSD",
@@ -4621,6 +4623,27 @@
         "quantity": 0.01389877499488425,
         "fee_usd": 0.009998000399920017,
         "notional_usd": 49.99000199960008
+      },
+      {
+        "time": "2026-12-22T21:16:00.117962+00:00",
+        "symbol": "PF_XAUUSD",
+        "side": "SELL",
+        "position_side": "LONG",
+        "reason": "TREND_EXIT",
+        "price": 3601.14,
+        "quantity": 0.01389877499488425,
+        "fee_usd": 0.010010286917015493,
+        "realized_pnl_usd": 0.041424298160450235
+      },
+      {
+        "time": "2026-12-22T21:16:34.475002+00:00",
+        "symbol": "PF_XAUUSD",
+        "side": "BUY",
+        "position_side": "LONG",
+        "price": 3602.84,
+        "quantity": 0.013875165702501384,
+        "fee_usd": 0.009998000399920019,
+        "notional_usd": 49.99000199960009
       }
     ]
   }
