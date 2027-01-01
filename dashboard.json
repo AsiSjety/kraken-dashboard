@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T21:54:44.083546+00:00",
+  "updated_at": "2027-01-01T22:30:18.334118+00:00",
   "cash_usd": 659.99,
-  "equity": 931.38,
+  "equity": 930.12,
   "realized_pnl": -77.24,
-  "unrealized_pnl": 8.62,
-  "total_pnl": -68.62,
+  "unrealized_pnl": 7.36,
+  "total_pnl": -69.88,
   "closed_trades": 138,
   "wins": 44,
   "losses": 94,
@@ -17,9 +17,9 @@
   "average_loss": -2.5812,
   "total_fees": 142.5134,
   "decision_counts": {
-    "BUY": 247,
-    "SELL": 219,
-    "WAIT": 4534
+    "BUY": 245,
+    "SELL": 218,
+    "WAIT": 4537
   },
   "strategy": "adaptive_long_short_paper",
   "short_positions": 2,
@@ -295,11 +295,11 @@
       "quantity": 0.14382474124788253,
       "side": "SHORT",
       "entry_price": 1608.6,
-      "current_price": 1562.99,
+      "current_price": 1571.95,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 27.8709,
-      "unrealized_pnl_usd": 4.7352,
+      "market_value_usd": 26.5771,
+      "unrealized_pnl_usd": 3.4414,
       "leverage": 10,
       "margin_usd": 23.1356,
       "stop_price": 1643.9892,
@@ -309,11 +309,11 @@
       "quantity": 223.10990834694488,
       "side": "SHORT",
       "entry_price": 1.06979,
-      "current_price": 1.05217,
+      "current_price": 1.05201,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 242.5646,
-      "unrealized_pnl_usd": 3.8839,
+      "market_value_usd": 242.6003,
+      "unrealized_pnl_usd": 3.9196,
       "leverage": 1,
       "margin_usd": 238.6807,
       "stop_price": 1.09332538,
@@ -4548,6 +4548,10 @@
     {
       "time": "2027-01-01T21:54:44.006713+00:00",
       "equity": 931.3764557188058
+    },
+    {
+      "time": "2027-01-01T22:30:18.280384+00:00",
+      "equity": 930.1183325135926
     }
   ],
   "gold_scalper": {
@@ -4569,23 +4573,23 @@
     "win_rate_pct": 33.33,
     "total_fees_usd": 1.1993,
     "funding_paid_usd": 0.0382,
-    "relative_funding_rate": 6.1998375e-06,
+    "relative_funding_rate": 3.7376483333333e-05,
     "legacy_funding_refund_usd": 3.8762,
     "max_drawdown_pct": 1.5204,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3576.0299999999997,
-    "last_spread_pct": 0.038031000858497484,
-    "last_signal": "WIDE_SPREAD",
+    "last_price": 3575.5150000000003,
+    "last_spread_pct": 0.015941759438854647,
+    "last_signal": "WAIT",
     "last_action": "SELL_STOP_LOSS",
-    "samples": 167,
-    "decisions": 66847,
+    "samples": 162,
+    "decisions": 67009,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2027-01-01T21:58:14.421175+00:00",
+    "updated_at": "2027-01-01T22:33:49.168189+00:00",
     "trades": [
       {
         "time": "2026-12-22T04:19:13.468447+00:00",
