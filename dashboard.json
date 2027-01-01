@@ -1,29 +1,29 @@
 {
-  "updated_at": "2027-01-01T12:50:05.147652+00:00",
-  "cash_usd": 105.04,
-  "equity": 932.74,
-  "realized_pnl": -65.12,
-  "unrealized_pnl": -2.13,
-  "total_pnl": -67.26,
-  "closed_trades": 133,
+  "updated_at": "2027-01-01T13:46:50.670027+00:00",
+  "cash_usd": 218.61,
+  "equity": 928.38,
+  "realized_pnl": -69.32,
+  "unrealized_pnl": -2.3,
+  "total_pnl": -71.62,
+  "closed_trades": 134,
   "wins": 43,
-  "losses": 90,
-  "win_rate_pct": 32.33,
+  "losses": 91,
+  "win_rate_pct": 32.09,
   "gross_profit": 159.0718,
-  "gross_loss": 224.196,
-  "profit_factor": 0.7095,
-  "expectancy_per_trade": -0.4897,
+  "gross_loss": 228.3925,
+  "profit_factor": 0.6965,
+  "expectancy_per_trade": -0.5173,
   "average_win": 3.6993,
-  "average_loss": -2.4911,
-  "total_fees": 136.0275,
+  "average_loss": -2.5098,
+  "total_fees": 136.9714,
   "decision_counts": {
-    "BUY": 258,
-    "SELL": 208,
-    "WAIT": 4534
+    "BUY": 256,
+    "SELL": 209,
+    "WAIT": 4535
   },
   "strategy": "adaptive_long_short_paper",
-  "short_positions": 3,
-  "max_drawdown_pct": 8.34,
+  "short_positions": 2,
+  "max_drawdown_pct": 8.77,
   "pair_stats": {
     "XBTUSD": {
       "closed_trades": 9,
@@ -48,15 +48,15 @@
       "profit_factor": 0.3665462924151105
     },
     "SOLUSD": {
-      "closed_trades": 10,
+      "closed_trades": 11,
       "wins": 4,
-      "losses": 6,
-      "win_rate": 40.0,
-      "realized_pnl": 6.5404500478056065,
-      "average_pnl": 0.6540450047805606,
+      "losses": 7,
+      "win_rate": 36.36363636363637,
+      "realized_pnl": 2.3439707103419956,
+      "average_pnl": 0.21308824639472687,
       "gross_profit": 21.389684433269526,
-      "gross_loss": 14.84923438546392,
-      "profit_factor": 1.440457055092896
+      "gross_loss": 19.04571372292753,
+      "profit_factor": 1.123070773006542
     },
     "XRPUSD": {
       "closed_trades": 8,
@@ -295,39 +295,25 @@
       "quantity": 0.14547375112182934,
       "side": "SHORT",
       "entry_price": 1609.37,
-      "current_price": 1609.37,
+      "current_price": 1622.67,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 232.2481,
-      "unrealized_pnl_usd": -1.873,
+      "market_value_usd": 230.3056,
+      "unrealized_pnl_usd": -3.8155,
       "leverage": 1,
       "margin_usd": 234.1211,
       "stop_price": 1644.77614,
       "take_profit_price": 1557.87016
     },
-    "SOLUSD": {
-      "quantity": 3.8633076828910817,
-      "side": "SHORT",
-      "entry_price": 60.48,
-      "current_price": 60.48,
-      "entry_quote_to_usd_rate": 1.0,
-      "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 114.9572,
-      "unrealized_pnl_usd": -1.8692,
-      "leverage": 2,
-      "margin_usd": 116.8264,
-      "stop_price": 61.810559999999995,
-      "take_profit_price": 58.544639999999994
-    },
     "EURUSD": {
       "quantity": 223.10990834694488,
       "side": "SHORT",
       "entry_price": 1.06979,
-      "current_price": 1.05228,
+      "current_price": 1.05226,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 242.5401,
-      "unrealized_pnl_usd": 3.8593,
+      "market_value_usd": 242.5445,
+      "unrealized_pnl_usd": 3.8638,
       "leverage": 1,
       "margin_usd": 238.6807,
       "stop_price": 1.09332538,
@@ -337,11 +323,11 @@
       "quantity": 186.25077802758557,
       "side": "LONG",
       "entry_price": 1.27939,
-      "current_price": 1.26756,
+      "current_price": 1.26704,
       "entry_quote_to_usd_rate": 1.0,
       "current_quote_to_usd_rate": 1.0,
-      "market_value_usd": 236.0604,
-      "unrealized_pnl_usd": -2.2508,
+      "market_value_usd": 235.9636,
+      "unrealized_pnl_usd": -2.3476,
       "leverage": 1,
       "margin_usd": 238.2874,
       "stop_price": 1.25124342,
@@ -349,16 +335,6 @@
     }
   },
   "trades": [
-    {
-      "time": "2026-12-08T19:07:30.114272+00:00",
-      "pair": "ADAUSD",
-      "side": "SELL",
-      "price": 0.129279,
-      "quantity": 771.0772739099651,
-      "fee_usd": 0.3987363955752255,
-      "proceeds_usd": 99.28536249823115,
-      "realized_pnl_usd": -0.7146375017688626
-    },
     {
       "time": "2026-12-08T19:07:30.114370+00:00",
       "pair": "AVAXUSD",
@@ -2878,6 +2854,18 @@
       "fee_usd": 0.9346113946450105,
       "stop_price": 61.810559999999995,
       "take_profit_price": 58.544639999999994
+    },
+    {
+      "time": "2027-01-01T13:46:50.606370+00:00",
+      "pair": "SOLUSD",
+      "side": "CLOSE_SHORT",
+      "price": 61.08,
+      "exit_reason": "SIGNAL",
+      "quantity": 3.8633076828910817,
+      "notional_usd": 235.97083327098727,
+      "leverage": 2,
+      "fee_usd": 0.9438833330839491,
+      "realized_pnl_usd": -4.196479337463611
     }
   ],
   "equity_history": [
@@ -4504,6 +4492,10 @@
     {
       "time": "2027-01-01T12:50:05.079681+00:00",
       "equity": 932.7421718557205
+    },
+    {
+      "time": "2027-01-01T13:46:50.607897+00:00",
+      "equity": 928.3799971389197
     }
   ],
   "gold_scalper": {
@@ -4525,23 +4517,23 @@
     "win_rate_pct": 33.33,
     "total_fees_usd": 1.1993,
     "funding_paid_usd": 0.0382,
-    "relative_funding_rate": 5.950220833333e-06,
+    "relative_funding_rate": 6.015091666667e-06,
     "legacy_funding_refund_usd": 3.8762,
     "max_drawdown_pct": 1.5204,
     "daily_trade_count": 0,
     "daily_loss_limit_pct": 2.5,
-    "last_price": 3579.635,
-    "last_spread_pct": 0.022628005369260983,
+    "last_price": 3580.175,
+    "last_spread_pct": 0.0002793159552190474,
     "last_signal": "WAIT",
     "last_action": "SELL_STOP_LOSS",
-    "samples": 163,
-    "decisions": 64829,
+    "samples": 169,
+    "decisions": 64998,
     "position": {
       "quantity": 0.0,
       "entry_price": null,
       "entry_time": null
     },
-    "updated_at": "2027-01-01T12:53:35.528941+00:00",
+    "updated_at": "2027-01-01T13:50:21.171502+00:00",
     "trades": [
       {
         "time": "2026-12-22T04:19:13.468447+00:00",
